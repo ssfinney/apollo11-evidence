@@ -1,0 +1,9 @@
+{
+  "name": "Apollo 11 Evidence",
+  "short_name": "Apollo 11 Evidence",
+  "description": "A source-first guide to Apollo 11 archival materials that remain available for inspection.",
+  "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}],
+  "theme_color": "#141712",
+  "background_color": "#141712",
+  "display": "browser"
+}
