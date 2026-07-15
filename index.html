@@ -190,21 +190,42 @@
       .shell { width: min(100% - 32px, var(--max)); }
       .masthead { min-height: 58px; }
       .verified { display: none; }
-      .hero { padding-block: 68px 76px; }
-      .hero h1 { font-size: clamp(3.45rem, 17vw, 5rem); }
-      .claim-card { padding: 24px; transform: none; box-shadow: 9px 10px 0 rgba(0,0,0,.18); }
-      .evidence-nav { position: relative; }
-      .evidence-nav .shell { width: 100%; grid-template-columns: 1fr 1fr; }
-      .evidence-nav a { padding: 14px 16px; border-bottom: 1px solid var(--line); }
-      .evidence-nav a:nth-child(odd) { border-left: 0; }
-      .evidence-nav a:nth-child(even) { border-right: 0; }
+      .hero { padding-block: 52px 60px; }
+      .hero h1 { margin-block: 16px 22px; font-size: clamp(3rem, 14vw, 4.25rem); line-height: .88; }
+      .lede { font-size: 1rem; line-height: 1.5; }
+      .claim-card { padding: 21px; transform: none; box-shadow: 8px 9px 0 rgba(0,0,0,.18); }
+      .claim-card::before { left: 14px; font-size: .62rem; }
+      .claim-card blockquote { margin-bottom: 14px; font-size: 1.55rem; }
+      .evidence-nav { position: sticky; top: 0; overflow: hidden; }
+      .evidence-nav::after { content: ""; position: absolute; inset: 0 0 0 auto; width: 38px; pointer-events: none; background: linear-gradient(90deg, transparent, var(--forest)); }
+      .evidence-nav .shell { display: flex; width: 100%; overflow-x: auto; padding-right: 38px; scroll-padding-inline: 16px; scroll-snap-type: x proximity; scrollbar-width: none; overscroll-behavior-inline: contain; }
+      .evidence-nav .shell::-webkit-scrollbar { display: none; }
+      .evidence-nav a { flex: 0 0 auto; min-width: 148px; padding: 11px 16px 12px; border: 0; border-right: 1px solid var(--line); scroll-snap-align: start; white-space: nowrap; }
+      .evidence-nav a:first-child { border-left: 0; }
+      .evidence { scroll-margin-top: 68px; padding-block: 52px; }
+      .evidence-grid { gap: 26px; }
+      .section-title h2 { margin-top: 8px; font-size: clamp(2.6rem, 12.5vw, 3.55rem); line-height: .92; }
       .status-grid { grid-template-columns: 1fr; }
-      .status, .inspect, .source { padding: 19px; }
-      .source { grid-template-columns: 1fr; gap: 12px; }
+      .status-grid, .inspect { margin-bottom: 12px; }
+      .status, .inspect, .source { padding: 16px; }
+      .status p, .inspect p { line-height: 1.43; }
+      .limitation { margin-top: 14px; padding-top: 13px; }
+      .sources { gap: 8px; }
+      .source { grid-template-columns: 1fr; gap: 9px; }
+      .source h3 { margin-block: 5px 4px; font-size: 1.22rem; }
+      .source p { font-size: .94rem; }
       .domain { max-width: 100%; text-align: left; }
-      .hamilton-copy { padding: 52px 24px 62px; }
-      .hamilton-photo { min-height: 125vw; }
+      .hamilton-copy { padding: 44px 20px 52px; }
+      .hamilton-copy h2 { margin-block: 10px 18px; font-size: 3.7rem; }
+      .hamilton-photo { min-height: 108vw; max-height: 520px; }
+      .archive-link { padding: 17px; }
+      .conclusion { padding-block: 60px; }
+      .conclusion h2 { font-size: 2.8rem; line-height: .92; }
+      .conclusion .summary { font-size: 1rem; }
+      .source-index { padding-block: 52px; }
+      .source-index h2 { margin-bottom: 28px; font-size: 2.6rem; }
       .index-grid { grid-template-columns: 1fr; }
+      .index-group { padding: 20px; }
       .footer-inner { flex-direction: column; }
     }
 
@@ -360,6 +381,7 @@
     const progress = document.querySelector('.progress');
     const sections = [...document.querySelectorAll('.evidence')];
     const navLinks = [...document.querySelectorAll('.evidence-nav a')];
+    const navScroller = document.querySelector('.evidence-nav .shell');
     const updateProgress = () => {
       const range = document.documentElement.scrollHeight - innerHeight;
       progress.style.width = `${range > 0 ? Math.min(100, scrollY / range * 100) : 0}%`;
@@ -369,7 +391,13 @@
     const observer = new IntersectionObserver(entries => {
       const current = entries.filter(entry => entry.isIntersecting).sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
       if (!current) return;
-      navLinks.forEach(link => link.setAttribute('aria-current', String(link.hash === `#${current.target.id}`)));
+      navLinks.forEach(link => {
+        const active = link.hash === `#${current.target.id}`;
+        link.setAttribute('aria-current', String(active));
+        if (active && innerWidth <= 640) {
+          navScroller.scrollTo({ left: link.offsetLeft - (navScroller.clientWidth - link.offsetWidth) / 2, behavior: 'smooth' });
+        }
+      });
     }, { rootMargin: '-20% 0px -55% 0px', threshold: [0, .25, .5] });
     sections.forEach(section => observer.observe(section));
   </script>
