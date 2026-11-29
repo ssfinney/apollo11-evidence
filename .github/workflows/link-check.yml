@@ -1,0 +1,48 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "17 14 1 * *"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Run lychee on index.html
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --config lychee.toml ./index.html
+          output: lychee-report.md
+          fail: true
+
+      - name: Open an issue listing the broken links (scheduled runs only)
+        if: failure() && github.event_name == 'schedule'
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Link check found broken links
+          content-filepath: lychee-report.md
+          labels: link-check
+
+      - name: Refresh the verified stamp (scheduled runs, check passed)
+        if: success() && github.event_name == 'schedule'
+        run: |
+          today=$(date -u +"%B %-d, %Y")
+          if grep -q "Last verified $today" index.html; then
+            echo "Stamp already current."
+            exit 0
+          fi
+          sed -i -E "s/Last verified [A-Z][a-z]+ [0-9]{1,2}, [0-9]{4}/Last verified $today/g" index.html
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Link check passed: refresh the verified stamp to $today"
+          git push
