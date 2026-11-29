@@ -36,8 +36,9 @@ jobs:
         if: success() && github.event_name == 'schedule'
         run: |
           today=$(date -u +"%B %-d, %Y")
-          # Matches both stamps: "Links verified · <date>" and "last verified: <date>".
-          sed -i -E "s/(verified( ·|:) )[A-Z][a-z]+ [0-9]{1,2}, [0-9]{4}/\\1$today/g" index.html
+          # Matches both stamps: "Link check · <date>" and "last checked: <date>".
+          # The stamps name the automated check; the footer notes the sample atlas is checked by hand.
+          sed -i -E "s/(Link check · |last checked: )[A-Z][a-z]+ [0-9]{1,2}, [0-9]{4}/\\1$today/g" index.html
           if git diff --quiet; then
             echo "Stamp already current."
             exit 0
