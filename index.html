@@ -23,7 +23,7 @@
   <meta name="twitter:title" content="Apollo 11 Evidence: What Was Lost and What Survives">
   <meta name="twitter:description" content="Some Apollo 11 backup tapes were lost. Explore the film, records, hardware, and scientific materials that remain available to examine.">
   <meta name="twitter:image" content="https://ssfinney.github.io/apollo11-evidence/assets/margaret-hamilton.jpg">
-  <meta name="theme-color" content="#141712">
+  <meta name="theme-color" content="#06080b">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet">
@@ -86,7 +86,7 @@
       inset: -50%;
       z-index: 60;
       pointer-events: none;
-      opacity: .09;
+      opacity: .055;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 220 220' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       animation: grain 1.2s steps(6) infinite;
     }
@@ -153,7 +153,6 @@
     }
     .sky .stars { fill: #f4f1e6; }
     .masthead {
-      position: relative;
       z-index: 4;
       display: flex;
       align-items: center;
@@ -171,12 +170,12 @@
     .hero {
       position: relative;
       z-index: 2;
-      min-height: min(860px, calc(100vh - 66px));
+      min-height: min(760px, calc(100vh - 66px));
       display: grid;
       grid-template-columns: minmax(0, 1.4fr) minmax(280px, .6fr);
       gap: clamp(40px, 7vw, 110px);
       align-items: end;
-      padding-block: clamp(170px, 18vw, 250px) clamp(110px, 15vw, 200px);
+      padding-block: clamp(120px, 13vw, 160px) clamp(72px, 9vw, 120px);
     }
     .hero > * { animation: rise 1.8s cubic-bezier(.2,.7,.2,1) both; }
     .hero > :nth-child(2) { animation-delay: .45s; }
@@ -187,7 +186,7 @@
     .hero h1 {
       max-width: 900px;
       margin: 26px 0 32px;
-      font-size: clamp(3.4rem, 8.6vw, 8.4rem);
+      font-size: clamp(3.4rem, 8vw, 7rem);
       font-weight: 300;
       line-height: .9;
       letter-spacing: -.045em;
@@ -212,7 +211,7 @@
     .evidence-nav a[aria-current="true"]::after { transform: scaleX(1); }
 
     /* ---------- Evidence files ---------- */
-    .evidence { position: relative; scroll-margin-top: 100px; padding-block: clamp(84px, 11vw, 150px); border-bottom: 1px solid var(--line); background: linear-gradient(180deg, var(--void) 0%, var(--void-2) 100%); }
+    .evidence { position: relative; scroll-margin-top: 100px; padding-block: clamp(56px, 7vw, 96px); border-bottom: 1px solid var(--line); background: linear-gradient(180deg, var(--void) 0%, var(--void-2) 100%); }
     .evidence:nth-of-type(even) { background: linear-gradient(180deg, var(--void-2) 0%, var(--void) 100%); }
     .evidence-grid { display: grid; grid-template-columns: minmax(220px, .72fr) minmax(0, 1.28fr); gap: clamp(42px, 8vw, 120px); }
     .section-title { position: sticky; top: 112px; align-self: start; padding-top: 22px; border-top: 1px solid var(--line-strong); }
@@ -264,12 +263,12 @@
 
     /* ---------- Hamilton ---------- */
     .hamilton { color: var(--ink); background: var(--paper); }
-    .hamilton-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr); min-height: 780px; }
-    .hamilton-photo { position: relative; min-height: 640px; overflow: hidden; margin: 0; background: #0a0c0f; }
+    .hamilton-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr); }
+    .hamilton-photo { position: sticky; top: 118px; align-self: start; height: min(82vh, 880px); overflow: hidden; margin: 0; background: #0a0c0f; }
     .hamilton-photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(110% 85% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%); }
     .hamilton-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: grayscale(1) contrast(1.08) brightness(.96); }
     .hamilton-photo figcaption { position: absolute; z-index: 1; right: 16px; bottom: 16px; left: 16px; padding: 12px 14px; color: var(--paper); background: rgba(6,8,11,.84); font-size: .77rem; line-height: 1.4; backdrop-filter: blur(8px); }
-    .hamilton-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(44px, 7vw, 100px); }
+    .hamilton-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(40px, 5vw, 72px); }
     .hamilton-copy .kicker { color: var(--rust); }
     .hamilton-copy h2 { margin: 16px 0 26px; font-size: clamp(3.1rem, 6.4vw, 6.4rem); font-weight: 300; line-height: .86; letter-spacing: -.05em; }
     .hamilton-copy > p { font-size: 1.08rem; }
@@ -281,7 +280,7 @@
     .photo-source { display: inline-block; margin-top: 18px; color: #4e5348; text-underline-offset: 3px; }
 
     /* ---------- Closing frame ---------- */
-    .conclusion { position: relative; overflow: hidden; padding-block: clamp(110px, 15vw, 210px); background: radial-gradient(90% 70% at 50% 110%, #1a1d22 0%, var(--void) 70%); }
+    .conclusion { position: relative; overflow: hidden; padding-block: clamp(84px, 10vw, 140px); background: radial-gradient(90% 70% at 50% 110%, #1a1d22 0%, var(--void) 70%); }
     .conclusion::before { /* a thin lunar horizon, closing the reel */
       content: "";
       position: absolute;
@@ -297,7 +296,7 @@
     .conclusion .summary { max-width: 820px; color: #d0d0c7; font-size: 1.15rem; line-height: 1.6; }
 
     /* ---------- Source index ---------- */
-    .source-index { padding-block: clamp(64px, 8vw, 110px); color: var(--ink); background: var(--paper-2); }
+    .source-index { padding-block: clamp(48px, 6vw, 80px); color: var(--ink); background: var(--paper-2); }
     .source-index .kicker { color: var(--rust); }
     .source-index h2 { margin: 10px 0 42px; font-size: clamp(2.7rem, 5vw, 5.2rem); font-weight: 300; line-height: .92; letter-spacing: -.03em; }
     .index-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: rgba(21,23,26,.18); border: 1px solid rgba(21,23,26,.18); }
@@ -319,12 +318,13 @@
     .reveal-on .reveal.is-visible { opacity: 1; transform: none; }
 
     @media (max-width: 900px) {
+      body::before { animation: none; }
       .hero { min-height: auto; grid-template-columns: 1fr; align-items: start; }
       .claim-card { max-width: 560px; justify-self: end; }
       .evidence-grid { grid-template-columns: 1fr; }
       .section-title { position: relative; top: auto; }
       .hamilton-grid { grid-template-columns: 1fr; }
-      .hamilton-photo { min-height: min(720px, 115vw); }
+      .hamilton-photo { position: relative; top: auto; height: auto; min-height: min(720px, 115vw); }
       .conclusion-inner { grid-template-columns: 1fr; }
     }
 
@@ -437,7 +437,7 @@
           <div class="sources">
             <a class="source" href="https://svs.gsfc.nasa.gov/10451/" target="_blank" rel="noopener noreferrer"><div><span class="source-meta">NASA Goddard · 2009 restoration preview</span><h3>Watch or download partially restored Apollo 11 footage ↗</h3><p>NASA’s July 2009 preview: 15 partially restored clips by Lowry Digital, in several downloadable formats.</p></div><span class="domain">svs.gsfc.nasa.gov</span></a>
             <a class="source" href="https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html" target="_blank" rel="noopener noreferrer"><div><span class="source-meta">NASA History · Television and 16 mm film archive</span><h3>Browse Apollo 11 television and onboard film ↗</h3><p>Includes television clips, lunar-descent film, and surface footage.</p></div><span class="domain">history.nasa.gov</span></a>
-            <a class="source" href="https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/A11TapeSearchReport.pdf" target="_blank" rel="noopener noreferrer"><div><span class="source-meta">NASA · Primary-source PDF <span class="pdf">PDF</span></span><h3>Read NASA’s report on the missing backup tapes ↗</h3><p><em>The Apollo 11 Telemetry Data Recordings: A Final Report</em>. Explains what was recorded, what was lost, and what the search team concluded.</p></div><span class="domain">nasa.gov</span></a>
+            <a class="source" href="https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/A11TapeSearchReport.pdf" target="_blank" rel="noopener noreferrer"><div><span class="source-meta">NASA · Primary source <span class="pdf">PDF</span></span><h3>Read NASA’s report on the missing backup tapes ↗</h3><p><em>The Apollo 11 Telemetry Data Recordings: A Final Report</em>. Explains what was recorded, what was lost, and what the search team concluded.</p></div><span class="domain">nasa.gov</span></a>
           </div>
         </div>
       </div>
@@ -454,7 +454,7 @@
           <div class="inspect"><span class="eyebrow">What you can inspect</span><p>The official postflight mission report and NASA’s accounting of the missing backup recordings.</p><p class="limitation"><strong>Important limit</strong>Not all raw telemetry is online, and not every original measurement or backup recording survives.</p></div>
           <div class="sources">
             <a class="source" href="https://ntrs.nasa.gov/citations/19710015566" target="_blank" rel="noopener noreferrer"><div><span class="source-meta">NASA · Official postflight engineering report</span><h3>View the Apollo 11 Mission Report—NASA SP-238 ↗</h3><p>Covers trajectory, systems performance, communications, anomalies, and technical results.</p></div><span class="domain">ntrs.nasa.gov</span></a>
-            <a class="source" href="https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/A11TapeSearchReport.pdf" target="_blank" rel="noopener noreferrer"><div><span class="source-meta">NASA · Primary-source PDF <span class="pdf">PDF</span></span><h3>See which original backup recordings were lost ↗</h3><p>Distinguishes the missing backup recordings from the surviving mission record.</p></div><span class="domain">nasa.gov</span></a>
+            <a class="source" href="https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/A11TapeSearchReport.pdf" target="_blank" rel="noopener noreferrer"><div><span class="source-meta">NASA · Primary source <span class="pdf">PDF</span></span><h3>See which original backup recordings were lost ↗</h3><p>Distinguishes the missing backup recordings from the surviving mission record.</p></div><span class="domain">nasa.gov</span></a>
           </div>
         </div>
       </div>
@@ -576,7 +576,7 @@
       document.documentElement.classList.add('reveal-on');
     }
   </script>
-  <!-- GoatCounter: privacy-friendly visit counting, no cookies. Replace apollo11-evidence with Stephen's site code. -->
+  <!-- GoatCounter: privacy-friendly visit counting, no cookies. Site code is set. -->
   <script data-goatcounter="https://apollo11-evidence.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>
