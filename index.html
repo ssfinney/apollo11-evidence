@@ -264,7 +264,7 @@
     /* ---------- Hamilton ---------- */
     .hamilton { color: var(--ink); background: var(--paper); }
     .hamilton-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr); }
-    .hamilton-photo { position: relative; min-height: 640px; overflow: hidden; margin: 0; background: #0a0c0f; }
+    .hamilton-photo { position: sticky; top: 118px; align-self: start; height: min(82vh, 880px); overflow: hidden; margin: 0; background: #0a0c0f; }
     .hamilton-photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(110% 85% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%); }
     .hamilton-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: grayscale(1) contrast(1.08) brightness(.96); }
     .hamilton-photo figcaption { position: absolute; z-index: 1; right: 16px; bottom: 16px; left: 16px; padding: 12px 14px; color: var(--paper); background: rgba(6,8,11,.84); font-size: .77rem; line-height: 1.4; backdrop-filter: blur(8px); }
@@ -324,7 +324,7 @@
       .evidence-grid { grid-template-columns: 1fr; }
       .section-title { position: relative; top: auto; }
       .hamilton-grid { grid-template-columns: 1fr; }
-      .hamilton-photo { min-height: min(720px, 115vw); }
+      .hamilton-photo { position: relative; top: auto; height: auto; min-height: min(720px, 115vw); }
       .conclusion-inner { grid-template-columns: 1fr; }
     }
 
