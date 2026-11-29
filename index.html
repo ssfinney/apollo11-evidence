@@ -282,6 +282,18 @@
     .archive-link small { color: var(--muted); }
     .photo-source { display: inline-block; margin-top: 18px; color: #4e5348; text-underline-offset: 3px; }
 
+
+    /* ---------- Common claims ---------- */
+    .claims { padding-block: clamp(64px, 8vw, 110px); background: linear-gradient(180deg, var(--void-2) 0%, var(--void) 100%); border-top: 1px solid var(--line); }
+    .claims-head { max-width: 720px; margin-bottom: clamp(36px, 5vw, 56px); }
+    .claims-head h2 { margin: 14px 0 0; font-size: clamp(2.2rem, 4.4vw, 3.8rem); font-weight: 300; line-height: .98; letter-spacing: -.03em; }
+    .claims-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); }
+    .claim { padding: 28px; background: var(--void-2); }
+    .claim blockquote { margin: 0 0 14px; font: italic 400 1.3rem/1.25 var(--serif); color: var(--paper); }
+    .claim p { margin: 0 0 14px; font-size: .95rem; line-height: 1.55; color: #c9cdd4; }
+    .claim a { font-family: var(--mono); font-size: .7rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--orange); text-decoration: none; }
+    .claim a:hover, .claim a:focus-visible { text-decoration: underline; }
+    @media (max-width: 900px) { .claims-grid { grid-template-columns: 1fr; } .claim { padding: 22px; } }
     /* ---------- Closing frame ---------- */
     .conclusion { position: relative; overflow: hidden; padding-block: clamp(84px, 10vw, 140px); background: radial-gradient(90% 70% at 50% 110%, #1a1d22 0%, var(--void) 70%); }
     .conclusion::before { /* a thin lunar horizon, closing the reel */
@@ -542,6 +554,23 @@
           <a class="archive-link" href="https://doneyles.com/LM/Tales.html" target="_blank" rel="noopener noreferrer"><span class="source-meta">Don Eyles · Programmer’s account</span><strong>Read why the 1201 and 1202 alarms happened ↗</strong><small>Don Eyles, MIT Instrumentation Laboratory</small></a>
           <a class="archive-link" href="https://archive.org/details/Luminary99001J2k60" target="_blank" rel="noopener noreferrer"><span class="source-meta">Internet Archive · Scanned primary material</span><strong>View the LUMINARY 99 program listing ↗</strong><small>MIT Instrumentation Laboratory · July 14, 1969</small></a>
           <a class="photo-source" href="https://commons.wikimedia.org/wiki/File:Margaret_Hamilton_-_restoration.jpg" target="_blank" rel="noopener noreferrer">View photo source and rights information ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="claims" aria-labelledby="claims-title">
+      <div class="shell">
+        <div class="claims-head">
+          <span class="eyebrow">Common claims</span>
+          <h2 id="claims-title">Short answers, with the receipts.</h2>
+        </div>
+        <div class="claims-grid">
+          <article class="claim"><blockquote>“NASA destroyed the tapes to hide something.”</blockquote><p>The lost tapes were backup recordings, and it was NASA that searched for them for years and published the report. The television record itself survives in broadcast tapes, kinescopes, and restored footage.</p><a href="#film">See evidence file 01</a></article>
+          <article class="claim"><blockquote>“No one outside NASA could check it.”</blockquote><p>A British observatory tracked the mission on its own instruments, observatories still bounce lasers off the reflector the crew placed, and other nations’ orbiters have photographed the site.</p><a href="#independent">See evidence file 05</a></article>
+          <article class="claim"><blockquote>“If it happened, we’d be able to see the landing site.”</blockquote><p>We can. NASA’s Lunar Reconnaissance Orbiter has imaged the hardware, astronaut tracks, and disturbed soil since 2009, and Korea’s Danuri photographed the site in 2023.</p><a href="#equipment">See evidence file 03</a></article>
+          <article class="claim"><blockquote>“The rocks could be meteorites, or made on Earth.”</blockquote><p>The samples formed in a completely dry environment, with no hydrous minerals and no alteration products, a signature Earth rocks and meteorites weathered on Earth do not carry. Three minerals in them were new to science.</p><a href="https://curator.jsc.nasa.gov/education/lpetss/mineralogy.cfm" target="_blank" rel="noopener noreferrer">NASA’s sample curator on lunar mineralogy ↗</a></article>
+          <article class="claim"><blockquote>“The flag waves, so there was air.”</blockquote><p>The flag’s horizontal rod would not extend fully, so the flag hung with a slight waviness that looks windblown in photographs. There was no air on the surface to move it.</p><a href="http://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_11_30th.html" target="_blank" rel="noopener noreferrer">NASA’s caption for the flag photograph ↗</a></article>
+          <article class="claim"><blockquote>“There are no stars in the photos.”</blockquote><p>Surface photographs were exposed for sunlit ground, far too briefly to record stars. NASA’s own photography explainers make the same point about bright-subject exposures.</p><a href="https://science.nasa.gov/blogs/earth-matters/2011/09/28/where-are-the-stars/" target="_blank" rel="noopener noreferrer">NASA: where are the stars? ↗</a></article>
         </div>
       </div>
     </section>
