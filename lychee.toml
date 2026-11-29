@@ -1,0 +1,10 @@
+# Lychee configuration for the Apollo 11 evidence page.
+#
+# lpi.usra.edu (the Apollo sample atlas linked from evidence file 04)
+# refuses automated fetches - 403 to bots regardless of user agent,
+# verified 2026-11-29 - while serving human readers normally. It is
+# excluded here and checked by hand instead. Every other link on the
+# page is checked monthly and on every pull request.
+exclude = ["lpi\\.usra\\.edu"]
+max_retries = 2
+timeout = 20
