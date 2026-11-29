@@ -264,6 +264,7 @@
     /* ---------- Hamilton ---------- */
     .hamilton { color: var(--ink); background: var(--paper); }
     .hamilton-grid { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(320px, .95fr); }
+    .hamilton-media { min-width: 0; background: #0a0c0f; } /* fills the row, so the photo column stays dark below the sticky photo */
     .hamilton-photo { position: sticky; top: 118px; align-self: start; height: min(82vh, 880px); overflow: hidden; margin: 0; background: #0a0c0f; }
     .hamilton-photo::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(110% 85% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%); }
     .hamilton-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: grayscale(1) contrast(1.08) brightness(.96); }
@@ -499,10 +500,12 @@
 
     <section class="hamilton" aria-labelledby="hamilton-title">
       <div class="hamilton-grid">
+        <div class="hamilton-media">
         <figure class="hamilton-photo">
           <picture><source srcset="assets/margaret-hamilton.webp" type="image/webp"><img src="assets/margaret-hamilton.jpg" alt="Margaret Hamilton standing beside a tall stack of printed Apollo guidance software listings" width="2294" height="2853" loading="lazy"></picture>
           <figcaption>Margaret Hamilton in 1969 with printed listings of the Apollo lunar- and command-module flight software developed by the teams she led. Photo: Draper Laboratory, 1969; restored version via Wikimedia Commons (public domain).</figcaption>
         </figure>
+        </div>
         <div class="hamilton-copy">
           <p class="kicker">The software record</p>
           <h2 id="hamilton-title">Margaret Hamilton</h2>
