@@ -36,11 +36,12 @@ jobs:
         if: success() && github.event_name == 'schedule'
         run: |
           today=$(date -u +"%B %-d, %Y")
-          if grep -q "Last verified $today" index.html; then
+          # Matches both stamps: "Links verified · <date>" and "last verified: <date>".
+          sed -i -E "s/(verified( ·|:) )[A-Z][a-z]+ [0-9]{1,2}, [0-9]{4}/\\1$today/g" index.html
+          if git diff --quiet; then
             echo "Stamp already current."
             exit 0
           fi
-          sed -i -E "s/Last verified [A-Z][a-z]+ [0-9]{1,2}, [0-9]{4}/Last verified $today/g" index.html
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add index.html
