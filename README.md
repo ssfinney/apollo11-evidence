@@ -14,7 +14,7 @@ An honest, source-first look at Apollo 11. It is open about the archival failure
 
 ## How sources work
 
-Every factual line links to a primary source that says it: a NASA record, an archive, an observatory, or a foreign space agency's own release. A line that no openly readable primary source supports is trimmed or cut. Each file's "Important limit" note says what its evidence does not prove.
+Every factual line on the page links to a primary source that says it: a NASA record, an archive, an observatory, or a foreign space agency's own release. A line that no openly readable primary source supports is trimmed or cut. Each file's "Important limit" note says what its evidence does not prove.
 
 ## Link check
 
