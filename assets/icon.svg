@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Apollo 11 Evidence: lunar module on a gold Moon</title>
+  <rect width="64" height="64" fill="#141712"/>
+  <circle cx="32" cy="32" r="26" fill="#e8bb54"/>
+  <g fill="#141712"><rect x="30.2" y="15.6" width="3.6" height="2.6" rx=".5"/><path d="M26 18.6h12l3.6 4.4v6.2H22.4V23z"/><rect x="21" y="30.2" width="22" height="7.4" rx="1"/></g><g stroke="#141712" stroke-width="2.4" stroke-linecap="round" fill="none"><path d="M22.5 33.5 15 44.6M41.5 33.5 49 44.6M32 37.6v8"/><path d="M12.6 45.2h4.8M46.6 45.2h4.8M29.6 46.4h4.8"/></g>
+</svg>
