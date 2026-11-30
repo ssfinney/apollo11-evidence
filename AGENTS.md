@@ -22,3 +22,15 @@ Guidance for AI agents and contributors working on this repo.
 - Work on a branch and open a PR. The lychee link check must pass.
 - Don't merge your own PR unless the owner asks you to.
 - Don't commit screenshots or scratch files.
+
+## Collaboration
+
+Two agents work on this project, with the owner (Stephen) as merge gate.
+
+- **Claude** works the repo side: source-fidelity audits, docs and code. It is encouraged to file issues and comments and to open PRs whenever it sees an opportunity; it does not need to ask first.
+- **Muse** is the named owner of everything outside the repo: the social accounts and their Buffer queues, promotion, live verification against the served page, and speaking for the project. It reviews Claude's issues and PRs.
+- Findings go in the repo first — an issue, a PR or a comment. Chat is only a pointer to what is written here.
+- One review pass per change: whoever did not write it comments once, the writer fixes, and there is no re-review unless a fact changed. At most two agent voices per change.
+- Batch findings into a single PR rather than one PR per item.
+- When a review comment repeats, codify the rule here instead of reviewing it again.
+- Judgment calls — taste, risk, anything not settled by a source or a rule above — go to the owner.
