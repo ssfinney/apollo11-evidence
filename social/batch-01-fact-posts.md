@@ -2,7 +2,7 @@
 
 Draft copy for the project's X, Bluesky and Instagram accounts. Nothing here has been posted. Written by Claude for Muse to work from; the owner approves anything before it goes out.
 
-Built from the cards on [Apollo 11 Evidence](https://ssfinney.github.io/apollo11-evidence/). Each fact was checked on Nov 30, 2026 against the source page it cites, and every line is worded no stronger than that page. The site lines that ran ahead of their sources were fixed in #32, so the site and these posts now say the same thing. Every source link below also appears on `index.html`, so the site's link check covers it.
+Built from the cards on [Apollo 11 Evidence](https://ssfinney.github.io/apollo11-evidence/). Each fact was checked on Nov 30, 2026 against the source page it cites, and every line is worded no stronger than that page. The sources are the ones the site cites; some are later records about the mission (a NASA History article, the IEEE milestone record, the Apollo Lunar Surface Journal) rather than 1969 documents. The site lines that ran ahead of their sources were fixed in #32, so the site and these posts now say the same thing. Every source link below also appears on `index.html`, so the site's link check covers it.
 
 **How to read the counts.** X and Bluesky counts are for the post text alone. Add the link on X (it counts as 23 characters plus a space); all X versions leave room for it. On Bluesky, add the link as a link card or a first reply, since long URLs count in full there. Instagram captions don't make links clickable, so they say "link in bio".
 
@@ -149,21 +149,21 @@ Source: Jodrell Bank, "The Moon landing and Jodrell Bank" (link in bio).
 
 ## 6. Another country photographed the site
 
-**X** (174 + link)
+**X** (164 + link)
 
-It isn't only NASA's cameras. South Korea's Danuri orbiter photographed the Apollo 11 landing site in 2023, and Korea's science ministry and space agency published the image.
+It isn't only NASA. South Korea's Danuri orbiter photographed the Apollo 11 landing site in 2023, and Korea's science ministry and space agency published the image.
 
-**Bluesky** (207)
+**Bluesky** (197)
 
-It isn't only NASA's cameras. South Korea's Danuri lunar orbiter photographed the Apollo 11 landing site in May 2023, and Korea's science ministry and its space research institute, KARI, published the image.
+It isn't only NASA. South Korea's Danuri lunar orbiter photographed the Apollo 11 landing site in May 2023, and Korea's science ministry and its space research institute, KARI, published the image.
 
 **Instagram caption**
 
-The Apollo 11 landing site, seen by a camera NASA doesn't run. 🇰🇷🛰️
+The Apollo 11 landing site, seen by South Korea's lunar orbiter. 🇰🇷🛰️
 
 South Korea's Danuri lunar orbiter photographed the Apollo 11 landing site on May 10, 2023. The image was published by Korea's Ministry of Science and ICT and the Korea Aerospace Research Institute (KARI).
 
-It's one of the checks on the record made entirely outside NASA.
+It's a check on the record from another country's space program.
 
 Source: Korea Policy Briefing, MSIT and KARI release, September 2023 (link in bio).
 
@@ -172,17 +172,17 @@ Source: Korea Policy Briefing, MSIT and KARI release, September 2023 (link in bi
 **Source:** https://www.korea.kr/multi/visualNewsView.do?newsId=148923593
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#independent
 **Image:** The Danuri image itself only if the release's terms allow reuse (not checked). Otherwise a text card in the site's style with the date and a link.
-**Sourcing note:** The release page dates the photo May 10, 2023 and the article Sept 27, 2023. It doesn't name the camera, so don't add one. Who published it is from the site card's label (MSIT and KARI); confirm before tagging accounts.
+**Sourcing note:** The release page dates the photo May 10, 2023 and the article Sept 27, 2023. It doesn't name the camera, so don't add one. Don't call the mission entirely independent of NASA either: Danuri is a joint mission that carries a NASA instrument and uses NASA's tracking network. The image and its release are Korea's. Who published it is from the site card's label (MSIT and KARI); confirm before tagging accounts.
 
 ## 7. 48 pounds, 142 scientists, nine countries
 
-**X** (225 + link)
+**X** (228 + link)
 
-Apollo 11 brought back 48 pounds of lunar samples. In January 1970, 142 principal investigators from the US and eight other countries met in Houston to report their first findings, including three minerals not found on Earth.
+Apollo 11 brought back 48 pounds of lunar samples. In January 1970, 142 principal investigators from the US and eight other countries met in Houston to report their first findings, including three minerals then unknown on Earth.
 
-**Bluesky** (225)
+**Bluesky** (228)
 
-Apollo 11 brought back 48 pounds of lunar samples. In January 1970, 142 principal investigators from the US and eight other countries met in Houston to report their first findings, including three minerals not found on Earth.
+Apollo 11 brought back 48 pounds of lunar samples. In January 1970, 142 principal investigators from the US and eight other countries met in Houston to report their first findings, including three minerals then unknown on Earth.
 
 **Instagram caption**
 
@@ -190,7 +190,7 @@ The rocks came with paperwork, and with scientists from around the world. 🪨�
 
 Apollo 11 returned 48 pounds of lunar samples. From January 5 to 8, 1970, the 142 principal investigators selected to study them, from the US and eight other countries, gathered in Houston for the first Lunar Science Conference.
 
-Among their initial findings: three minerals not found on Earth.
+Among their initial findings: three minerals then unknown on Earth.
 
 Source: NASA History, "50 Years Ago: Apollo 11 Lunar Science Conference" (link in bio).
 
@@ -199,25 +199,23 @@ Source: NASA History, "50 Years Ago: Apollo 11 Lunar Science Conference" (link i
 **Source:** https://www.nasa.gov/history/50-years-ago-apollo-11-lunar-science-conference
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#data
 **Image:** A NASA photo of an Apollo 11 sample, or a still from NASA Johnson's Astromaterials 3D viewer (ares.jsc.nasa.gov/astromaterials3d); check the image credit.
-**Sourcing note:** The NASA page says 'three minerals not found on Earth', not 'new to science', and says nothing about how dry the samples were. Keep to its wording.
+**Sourcing note:** The NASA page says 'three minerals not found on Earth', a 1970 finding. These minerals have since been found in Earth rocks too (tranquillityite in Western Australia, reported in 2012), so keep it in the past: 'then unknown on Earth'. Don't say 'new to science' or anything about how dry the samples were.
 
 ## 8. Why the flag looks windblown
 
-**X** (206 + link)
+**X** (162 + link)
 
-Why does the Apollo 11 flag look windblown? Its horizontal rod wouldn't extend fully, so the flag kept a slight waviness. That's NASA's own caption for the photo. There was no air on the surface to move it.
+Why does the Apollo 11 flag look windblown? Its horizontal rod wouldn't extend fully, so the flag kept a slight waviness. That's NASA's own caption for the photo.
 
-**Bluesky** (230)
+**Bluesky** (225)
 
-Why does the Apollo 11 flag look windblown? NASA's caption for the photo explains it: the rod meant to hold the flag out horizontally wouldn't extend fully, so it kept a slight waviness. There was no air on the surface to move it.
+Why does the Apollo 11 flag look windblown? NASA's caption for the photo explains it: the rod meant to hold the flag out horizontally wouldn't extend fully, so it kept a slight waviness, which is what makes it look windblown.
 
 **Instagram caption**
 
 Why does the flag look like it's waving? 🇺🇸
 
 NASA's own caption for photo AS11-40-5875 explains it: the rod meant to hold the flag out horizontally would not extend fully, so the flag ended up with a slight waviness, giving the appearance of being windblown.
-
-There was no air on the Moon's surface to move it.
 
 Source: NASA NSSDC, Apollo 11 30th anniversary image page (link in bio).
 
@@ -226,23 +224,23 @@ Source: NASA NSSDC, Apollo 11 30th anniversary image page (link in bio).
 **Source:** http://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_11_30th.html
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#claims-title
 **Image:** NASA photo AS11-40-5875 itself (the caption this post quotes).
-**Sourcing note:** 'No air on the surface to move it' is the site's sentence, not the caption's. It's basic physics, but if every clause must be on the cited page, cut it.
+**Sourcing note:** Every line here is from the caption. The site adds that there was no air to move the flag; that isn't on the cited page, so it's left out.
 
 ## 9. Where are the stars?
 
-**X** (246 + link)
+**X** (245 + link)
 
-No stars in the Moon photos? Nearly every shot outside the lunar module was exposed at 1/250 of a second at f/5.6 to f/11, settings for bright sunlit ground. Stars are far too faint to register. Venus does show up in some Apollo 14 and 16 frames.
+No stars in the Moon photos? Nearly every shot outside the lunar module was exposed at 1/250 of a second at f/5.6 to f/11, settings for bright sunlit ground. Stars don't show at those settings. Venus does show up in some Apollo 14 and 16 frames.
 
-**Bluesky** (265)
+**Bluesky** (288)
 
-No stars in the Moon photos? Nearly every shot outside the lunar module was exposed at 1/250 of a second at f/5.6, f/8 or f/11, settings for bright sunlit ground. Stars are far too faint to register. Venus, far brighter, does appear in some Apollo 14 and 16 frames.
+No stars in the Moon photos? Nearly every shot outside the lunar module was exposed at 1/250 of a second at f/5.6, f/8 or f/11, settings for bright sunlit ground. Stars are far too faint to show in photos exposed for that. Venus, far brighter, does appear in some Apollo 14 and 16 frames.
 
 **Instagram caption**
 
 "Why are there no stars?" It's the camera settings. 📷✨
 
-According to the Apollo Lunar Surface Journal, the photos taken while crews were outside the lunar module were exposed at 1/250th of a second at f/5.6, f/8 or f/11, apart from some polarization pictures at 1/125th. Those are settings for brilliantly sunlit ground and spacesuits. Stars are far too faint to register at those exposures.
+According to the Apollo Lunar Surface Journal, the photos taken while crews were outside the lunar module were exposed at 1/250th of a second at f/5.6, f/8 or f/11, apart from some polarization pictures at 1/125th. Those are settings for brilliantly sunlit ground and spacesuits. At those exposures, stars are far too faint to show in the prints. The ALSJ notes that Sirius and a few other bright stars might have registered faintly on the negatives, too small to find.
 
 Venus, much brighter than any star, does turn up: in a series of nine Apollo 14 photographs and in three frames of an Apollo 16 panorama.
 
@@ -253,7 +251,7 @@ Source: Apollo Lunar Surface Journal, "Photographing Stars" (link in bio).
 **Source:** https://www.apollojournals.org/alsj/alsj-stars.html
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#claims-title
 **Image:** Any Apollo 11 surface photo with black sky (for example the Aldrin portrait frames); NASA imagery, check the frame credit.
-**Sourcing note:** ALSJ covers all Apollo surface photography, not only Apollo 11; the posts don't claim it's Apollo 11 only. 'Nearly every' is slightly weaker than the source's 'all ... excepting some polarization pictures', which is fine.
+**Sourcing note:** Don't say no star could register at all; ALSJ allows that a few bright ones might have, invisibly small. ALSJ covers all Apollo surface photography, not only Apollo 11; the posts don't claim it's Apollo 11 only. 'Nearly every' is slightly weaker than the source's 'all ... excepting some polarization pictures', which is fine.
 
 ## 10. The 1202 alarm
 

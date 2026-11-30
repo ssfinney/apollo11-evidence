@@ -5,6 +5,7 @@ Guidance for AI agents and contributors working on this repo.
 ## Shape
 - Everything lives in `index.html`, with inline CSS and JS. There is no build step, framework or package manager, and none should be added.
 - Assets go in `assets/`. Merging to `main` deploys to GitHub Pages.
+- `social/` holds draft copy for the project's social accounts. It isn't site content, and the editorial rules below apply to it as much as to the page.
 
 ## Editorial rules
 - Every factual line needs a primary source that actually says it. Read the page itself, not a search snippet.
