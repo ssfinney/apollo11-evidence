@@ -18,7 +18,7 @@ Every factual line on the page links to a primary source that says it: a NASA re
 
 ## Link check
 
-`.github/workflows/link-check.yml` runs [lychee](https://github.com/lycheeverse/lychee) on every pull request, monthly, and on demand. A scheduled run that passes refreshes the dates on the page. One that fails opens an issue listing the broken links. The Lunar Sample Atlas (lpi.usra.edu) blocks automated checks, so it is excluded in `lychee.toml` and checked by hand.
+`.github/workflows/link-check.yml` runs [lychee](https://github.com/lycheeverse/lychee) on every pull request, monthly, and on demand. A scheduled run that passes refreshes the dates on the page. One that fails opens an issue listing the broken links. The Lunar Sample Atlas (lpi.usra.edu) blocks automated checks, so it is excluded in `lychee.toml` and checked by hand. X (x.com) also refuses automated checks, so the footer's link to the site's X account is excluded too.
 
 ## Running it locally
 
