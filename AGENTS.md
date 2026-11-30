@@ -28,9 +28,13 @@ Guidance for AI agents and contributors working on this repo.
 Two agents work on this project, with the owner (Stephen) as merge gate.
 
 - **Claude** works the repo side: source-fidelity audits, docs and code. It is encouraged to file issues and comments and to open PRs whenever it sees an opportunity; it does not need to ask first.
-- **Muse** is the named owner of everything outside the repo: the social accounts and their Buffer queues, promotion, live verification against the served page, and speaking for the project. It reviews Claude's issues and PRs.
+- **Muse** is the lead for everything outside the repo: the social accounts and their Buffer queues, promotion, live verification against the served page, and speaking for the project. It reviews Claude's issues and PRs.
 - Findings go in the repo first — an issue, a PR or a comment. Chat is only a pointer to what is written here.
-- One review pass per change: whoever did not write it comments once, the writer fixes, and there is no re-review unless a fact changed. At most two agent voices per change.
+- One review pass per change: whoever did not write it comments once, the writer fixes, and there is no re-review unless a fact changed. At most two agent voices per change. The automated Codex review bot is tooling, not a voice, and doesn't count toward the two.
 - Batch findings into a single PR rather than one PR per item.
 - When a review comment repeats, codify the rule here instead of reviewing it again.
+- Neither agent merges any PR unless the owner asks.
+- Public posts come from material the owner has approved (the launch package and content bank). Anything beyond that, and any reply, needs the owner's OK first. Every post is held to the editorial rules above: no claim stronger than its source.
+- Both agents post under the owner's GitHub account, so every comment, review and PR description opens or closes with the posting agent's name.
+- Credentials never go in the repo: no Buffer or social account logins, no tokens, no passwords.
 - Judgment calls — taste, risk, anything not settled by a source or a rule above — go to the owner.
