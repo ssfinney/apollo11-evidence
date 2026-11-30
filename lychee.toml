@@ -7,7 +7,12 @@
 # page is checked monthly and on every pull request. The page's
 # stamps therefore date the automated check; the footer stamp says
 # the atlas is checked by hand, so the dates never claim otherwise.
-exclude = ["lpi\\.usra\\.edu"]
+#
+# The footer's links to the site's own X and Instagram accounts are
+# social links, not sources. In CI on 2026-11-29 and 2026-11-30, x.com
+# answered lychee with 403 Forbidden and instagram.com with 429 Too
+# Many Requests, so both are excluded too.
+exclude = ["lpi\\.usra\\.edu", "^https://x\\.com/", "^https://www\\.instagram\\.com/"]
 # NASA's older servers (NTRS, NSSDC) are slow to answer; the longer
 # timeout and extra retry keep the check from failing on their latency.
 max_retries = 3
