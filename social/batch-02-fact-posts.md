@@ -178,7 +178,7 @@ Source: Apollo in Real Time (link in bio).
 **Source:** https://apolloinrealtime.org/11
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#telemetry
 **Image:** A text card or the site's avatar. Don't use screenshots or clips of the site's synchronised footage: its rights notice says synchronised footage may only be reproduced with Stephen Slater's prior written permission.
-**Sourcing note:** Site wording: '11,000 hours of Mission Control audio', '240 hours of space-to-ground audio', '2,000 photographs', 'These 50 channels of Mission Control audio ... total over 11,000 hours'. The credits are the site's own. Don't say how the audio was digitized; the site doesn't tie itself to the UT Dallas work, so don't link the two posts as one story.
+**Sourcing note:** Site wording: '11,000 hours of Mission Control audio', '240 hours of space-to-ground audio', '2,000 photographs', 'These 50 channels of Mission Control audio ... total over 11,000 hours'. The credits are the site's own. Its Thanks section credits 'Dr. John Hansen and the National Science Foundation 30-track Mission Control audio digitization', the work post 5 covers (the UT Dallas article names Hansen as its lead), so the two posts can run as a pair. The site itself doesn't name UT Dallas, so attribute the university link to the UT Dallas article.
 
 ## 7. The spacecraft you can visit
 
@@ -223,20 +223,20 @@ The laser reflectors on the Moon do real science. Ranging to them measured the M
 
 The mirrors on the Moon are still doing science. 🌍↔️🌕
 
-Retroreflectors were placed near lunar landing sites between 1969 and 1973, Apollo 11's first among them. Lunar laser ranging has produced data continuously for over 57 years, and its precision has improved from several decimeters in the early days to sub-centimeter, even millimeter, level today.
+Retroreflectors were placed near the landing sites of Apollo 11, 14 and 15 and the Soviet Luna 17 and 21 missions between 1969 and 1973. Lunar laser ranging has produced data continuously for over 57 years, and its precision has improved from several decimeters in the early days to sub-centimeter, even millimeter, level today.
 
 One of its earliest major results: the Moon is moving away from Earth at about 3.8 cm a year, caused by tidal dissipation in the Earth-Moon system.
 
 Laser ranging has also become one of the strongest tools for testing Einstein's general relativity in the solar system, including fine tests of the equivalence principle.
 
-Source: NASA's International Laser Ranging Service, "Lunar Laser Ranging contributions" (link in bio).
+Source: International Laser Ranging Service, "Lunar Laser Ranging contributions" (link in bio).
 
 #Apollo11 #Physics #Relativity #Astronomy
 
 **Source:** https://ilrs.gsfc.nasa.gov/science/scienceContributions/lunar.html
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#equipment
 **Image:** A simple diagram card: Earth, Moon, a laser line, '3.8 cm / year'. No agency logos.
-**Sourcing note:** These results are for lunar laser ranging as a whole, which uses all the reflectors (Apollo and Lunokhod), not only Apollo 11's. Don't say 'Apollo 11's mirror showed'. 'Apollo 11's first among them' rests on the 1969 date on the ILRS page plus the site's own reflector timeline (batch 1, post 4). The page says '57 years' and was last modified Sep 30, 2026. The page doesn't mention the Moon's core, so don't add it.
+**Sourcing note:** These results are for lunar laser ranging as a whole, which uses all the reflectors (Apollo and Lunokhod), not only Apollo 11's. Don't say 'Apollo 11's mirror showed'. The page gives one date range for all five deployments, so don't say which came first from this source alone. The ILRS describes itself as 'a service of the International Association of Geodesy'; NASA Goddard hosts the site, so don't call it NASA's. The page says '57 years' and was last modified Sep 30, 2026. The page doesn't mention the Moon's core, so don't add it.
 
 ## 9. The flight software, page by page
 
@@ -256,17 +256,15 @@ The Apollo Guidance Computer ran programs written at the MIT Instrumentation Lab
 
 Paul Fjeld photographed printouts of both held at the MIT Museum, and the Virtual AGC Project put the scans on the Internet Archive, marked public domain. Anyone can page through or download them.
 
-These are the programs written by the teams Margaret Hamilton led.
-
 Sources: Internet Archive, COMANCHE 55 and LUMINARY 99 AGC program listings (links in bio).
 
-#Apollo11 #Software #ComputerHistory #MargaretHamilton
+#Apollo11 #Software #ComputerHistory
 
 **Source:** https://archive.org/details/Comanche55J2k60
 **Also:** https://archive.org/details/Luminary99001J2k60
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#hamilton-title
 **Image:** A page from one of the listings (public domain mark on both items), or the 1969 Draper Laboratory photo of Hamilton the site already credits.
-**Sourcing note:** Archive wording: COMANCHE 55 is 'Apollo Guidance Computer Command Module software for Apollo 11 mission', 'digitally photographed by Paul Fjeld from a printout residing in the MIT Museum', publication date 1969-04-01. LUMINARY 99 Rev. 1 is 'Lunar Module software for Apollo 11 mission', 'Photographed by Paul Fjeld from a printout in the MIT Museum', 1969-07-14. The Hamilton line is from the site's own Hamilton section ('Her teams developed the Apollo spacecraft's onboard flight software'), not from the archive pages; cut it if Muse wants each post to rest on its own links. Don't give a page count; neither page states one.
+**Sourcing note:** Archive wording: COMANCHE 55 is 'Apollo Guidance Computer Command Module software for Apollo 11 mission', 'digitally photographed by Paul Fjeld from a printout residing in the MIT Museum', publication date 1969-04-01. LUMINARY 99 Rev. 1 is 'Lunar Module software for Apollo 11 mission', 'Photographed by Paul Fjeld from a printout in the MIT Museum', 1969-07-14. Neither archive page mentions Margaret Hamilton, so the caption doesn't tie these listings to her teams. If Muse uses the Hamilton photo, keep its caption to what the site's Hamilton section and photo credit say. Don't give a page count; neither page states one.
 
 ## 10. Exactly where Eagle landed
 
