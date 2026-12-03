@@ -51,5 +51,5 @@ One image per Instagram post, 1080×1350, prepared for Week 2 (December 7–13, 
 
 - **What it is:** LROC orbital image of the Apollo 11 landing site and West Crater, with the LROC team's own "Apollo 11 Site" label and scale bar kept in frame.
 - **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Apollo_11_Landing_Site_%26_West_Crater.png (LROC release image: https://lroc.sese.asu.edu/news/uploads/lm_westcrater.png)
-- **License:** Public domain (NASA).
-- **Credit line:** NASA/GSFC/Arizona State University.
+- **License:** LROC's Terms of Use & Citation Policy (https://lroc.im-ldi.com/about/terms) say images on the LROC website, including featured images, are copyrighted; educational use is permitted without prior permission when credited as below, and commercial use needs permission. Wikimedia Commons tags this file public domain (NASA), but LROC's own terms govern here.
+- **Credit line:** NASA/GSFC/Arizona State University (short form NASA/GSFC/ASU is also accepted). Runs in the Instagram caption.

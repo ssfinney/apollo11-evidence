@@ -230,10 +230,12 @@ The same page has a playback of the moonwalk traverse and images of the site fro
 
 Source: LROC, "Apollo 11: Temporal Traverse" (link in bio).
 
+Image: NASA/GSFC/Arizona State University.
+
 #Apollo11 #LRO #MoonLanding #SpaceHistory
 
 **Source:** https://lroc.im-ldi.com/featured_sites/59
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#equipment
-**Image:** `week-2-images/dec-13-lroc-site.jpg` — LROC image of the Apollo 11 landing site and West Crater, via Wikimedia Commons (public domain); credit line NASA/GSFC/Arizona State University, as the batch note requires checking. The crop keeps the image's own "Apollo 11 Site" label in frame. The caption names no hardware, per the batch sourcing note.
+**Image:** `week-2-images/dec-13-lroc-site.jpg` — LROC image of the Apollo 11 landing site and West Crater, via Wikimedia Commons (tagged public domain there, but LROC's own terms treat its site images as copyrighted and free for educational use with credit; see the credits file); credit line NASA/GSFC/Arizona State University, as the batch note requires checking. The Instagram caption carries that credit, per LROC's citation policy. The crop keeps the image's own "Apollo 11 Site" label in frame. The caption names no hardware, per the batch sourcing note.
 **Carousel plan:** Single image, as the batch copy specifies.
 **Sourcing note (from batch 2):** Coordinates, time, '21.5 hours on the lunar surface' and the single EVA are from the page text. The traverse playback, flip book and image tabs load with JavaScript, so a plain fetch saw the controls but not the pictures; open the page in a browser before posting. Don't name hardware visible in the images (descent stage, tracks, experiments): that was the Dec 6 Instagram issue last time, and this page's text doesn't name any. The page also says '21.5 kg of lunar samples'; that's not used here because the site and batch 1 use NASA's '48 pounds', and the two figures don't match exactly.
