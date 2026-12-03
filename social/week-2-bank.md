@@ -4,7 +4,7 @@
 
 Seven days, Monday December 7 to Sunday December 13, 2026, for X (@apolloevidence), Instagram (@Apollo_evidence) and Bluesky (@apolloevidence.bsky.social). Daily info-only posts, no replies, per the project rules.
 
-**Where the copy comes from.** All seven days are taken unchanged from batch 2 (`social/batch-02-fact-posts.md` on the `social/batch-02` branch, reviewed and approved on PR #36 on Dec 1, 2026). No new posts were drafted: batch 2 had more usable posts than Week 2 has days. Two scheduling notes from that review are applied:
+**Where the copy comes from.** All seven days are taken unchanged from batch 2 (`social/batch-02-fact-posts.md` on the `social/batch-02` branch, reviewed and approved on PR #36 on Dec 1, 2026). The one addition is the photo credit line that CC BY requires in the Dec 10 Instagram caption. No new posts were drafted: batch 2 had more usable posts than Week 2 has days. Two scheduling notes from that review are applied:
 
 - The UT Dallas audio post (batch 2, post 5, "170 years of listening") is **not** in Week 2. It is being spaced weeks later, as decided.
 - The National Archives post (batch 2, post 4) sits on Friday December 11, five days clear of the December 6 post, as decided.
@@ -13,7 +13,7 @@ Seven days, Monday December 7 to Sunday December 13, 2026, for X (@apolloevidenc
 
 **How to read the counts.** Same conventions as batches 1 and 2. X and Bluesky counts are for the post text alone. Add the link on X (it counts as 23 characters plus a space); all X versions leave room for it. On Bluesky, add the link as a link card or a first reply. Instagram captions say "link in bio".
 
-**Images.** One prepared image per day, 1080×1350, in `apollo-week-2-images/` beside this file, with full source, license and credit lines in `apollo-week-2-images/credits.md`. Each day below names its image file and any place the prepared image differs from the batch file's suggestion.
+**Images.** One prepared image per day, 1080×1350, in `week-2-images/` beside this file, with full source, license and credit lines in `week-2-images/credits.md`. Each day below names its image file and any place the prepared image differs from the batch file's suggestion.
 
 **Approval.** On your go-ahead, each approved day is loaded into Buffer in the established daily order as its channel slots free up, and each scheduled slot is confirmed before the next day is loaded.
 
@@ -43,7 +43,7 @@ Source: NASA History, Apollo 11 Video Library (link in bio).
 
 **Source:** https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#film
-**Image:** `apollo-week-2-images/dec-07-16mm-frame.jpg` — Frame from the Apollo 11 lunar landing 16 mm clip in NASA History's Apollo 11 Video Library (public domain). The library's compiled clip presents the film rotated; this frame was rotated upright and upscaled to 1080×1350. Full credit in the image set's credits file.
+**Image:** `week-2-images/dec-07-16mm-frame.jpg` — Frame from the Apollo 11 lunar landing 16 mm clip in NASA History's Apollo 11 Video Library (public domain). The library's compiled clip presents the film rotated; this frame was rotated upright and upscaled to 1080×1350. Full credit in the image set's credits file.
 **Carousel plan:** Single image, as the batch copy specifies.
 **Sourcing note (from batch 2):** Page wording: 'It ran at 6 frames per second for the landing and was fitted with a 10mm wide-angle lens' and 'Buzz set the 16mm DAC (data acquisition camera, or sequence camera) to run at one frame per second.' The page doesn't say where in the cabin the camera was mounted, so don't add it. Don't claim a running time or frame count.
 
@@ -75,7 +75,7 @@ Source: Smithsonian National Air and Space Museum, "Apollo 11 Command Module Col
 
 **Source:** https://airandspace.si.edu/collection-objects/command-module-apollo-11/nasm_A19700102000
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#equipment
-**Image:** `apollo-week-2-images/dec-08-columbia.jpg` — Smithsonian photo of Columbia (NASM-98-16042), Eric Long, CC0, via Wikimedia Commons. This answers the batch note's condition: the object record is Open Access (CC0), so the museum's own photo is usable with credit.
+**Image:** `week-2-images/dec-08-columbia.jpg` — Smithsonian photo of Columbia (NASM-98-16042), Eric Long, CC0, via Wikimedia Commons. This answers the batch note's condition: the object record is Open Access (CC0), so the museum's own photo is usable with credit.
 **Carousel plan:** Single image, as the batch copy specifies.
 **Sourcing note (from batch 2):** Page wording: 'the living quarters for the three-person crew during most of the first crewed lunar landing mission' and 'Overall: 8 ft. 11 in. × 12 ft. 10 in., 9130lb.' The page doesn't say which dimension is height, so the caption gives them as the museum does; don't relabel them 'tall' or 'across'. Don't say Columbia 'carried the crew home'; true history, but not on this page. 'On display' is current as of Dec 1, 2026; recheck before posting.
 
@@ -107,7 +107,7 @@ Source: NASA, "The Apollo 11 Telemetry Data Recordings: A Final Report" (link in
 
 **Source:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/A11TapeSearchReport.pdf
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#film
-**Image:** `apollo-week-2-images/dec-09-slow-scan-tv.jpg` — NASA slow-scan television frame of the first steps ("Apollo 11, Onto a New World", NASA on The Commons), public domain, via Wikimedia Commons. The batch copy suggested a text card or a restored-footage still; a real slow-scan frame was prepared instead, since the scan lines are the post's subject. The card remains the fallback if you prefer it.
+**Image:** `week-2-images/dec-09-slow-scan-tv.jpg` — NASA slow-scan television frame of the first steps ("Apollo 11, Onto a New World", NASA on The Commons), public domain, via Wikimedia Commons. The batch copy suggested a text card or a restored-footage still; a real slow-scan frame was prepared instead, since the scan lines are the post's subject. The card remains the fallback if you prefer it.
 **Carousel plan:** Single image, as the batch copy specifies (text-card alternative noted in the batch file).
 **Sourcing note (from batch 2):** Report wording: 'a nonstandard scan format of 10 frames per second and 320 lines of resolution, compared with the U.S. television standard of 30 frames per second and 525 lines', and NASA 'hired the RCA Corporation to build a scan converter'. That the backup tapes held the raw slow-scan signal is the same report (and batch 1, post 1). Don't say the broadcast was 'blurry' or put a number on how much quality was lost; the report gives none.
 
@@ -133,12 +133,14 @@ Paul Fjeld photographed printouts of both held at the MIT Museum, and the Virtua
 
 Sources: Internet Archive, COMANCHE 55 and LUMINARY 99 AGC program listings (links in bio).
 
+Photo: Steve Jurvetson, CC BY 2.0 (creativecommons.org/licenses/by/2.0), cropped.
+
 #Apollo11 #Software #ComputerHistory
 
 **Source:** https://archive.org/details/Comanche55J2k60
 **Also:** https://archive.org/details/Luminary99001J2k60
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#hamilton-title
-**Image:** `apollo-week-2-images/dec-10-agc.jpg` — Apollo Guidance Computer, photo by Steve Jurvetson, CC BY 2.0, via Wikimedia Commons. The batch copy's first choice was a page from the archive.org listing scans (public domain there); a real photograph was prepared for this set instead. The scan page remains available if you prefer the document itself.
+**Image:** `week-2-images/dec-10-agc.jpg` — Apollo Guidance Computer and navigation system from the second lunar module, LM-2 (Future Ventures' Space Collection, per the photographer's Flickr page), photo by Steve Jurvetson, CC BY 2.0, cropped. The credit is printed on the image and must also run in the caption on every channel (see the credits file). The batch copy's first choice was a page from the archive.org listing scans (public domain there); a real photograph was prepared for this set instead. The scan page remains available if you prefer the document itself.
 **Carousel plan:** Single image. If you would rather show the listings, slide 1 could be a COMANCHE 55 scan page from the Internet Archive (public domain mark on the item).
 **Sourcing note (from batch 2):** Archive wording: COMANCHE 55 is 'Apollo Guidance Computer Command Module software for Apollo 11 mission', 'digitally photographed by Paul Fjeld from a printout residing in the MIT Museum', publication date 1969-04-01. LUMINARY 99 Rev. 1 is 'Lunar Module software for Apollo 11 mission', 'Photographed by Paul Fjeld from a printout in the MIT Museum', 1969-07-14. Neither archive page mentions Margaret Hamilton, so the caption doesn't tie these listings to her teams. If Muse uses the Hamilton photo, keep its caption to what the site's Hamilton section and photo credit say. Don't give a page count; neither page states one.
 
@@ -168,7 +170,7 @@ Source: National Archives, "Apollo 11 Mission Image" (link in bio).
 
 **Source:** https://www.archives.gov/research/still-pictures/highlights/apollo-11-mission-image
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#film
-**Image:** `apollo-week-2-images/dec-11-as11-40-5903.jpg` — AS11-40-5903 itself, downloaded via Wikimedia Commons (NASA, photo by Neil A. Armstrong, public domain) — exactly the frame the batch copy specifies.
+**Image:** `week-2-images/dec-11-as11-40-5903.jpg` — AS11-40-5903 itself, downloaded via Wikimedia Commons (NASA, photo by Neil A. Armstrong, public domain) — exactly the frame the batch copy specifies.
 **Carousel plan:** Single image as drafted. Optional carousel: one or two more frames from the same National Archives file unit could follow it, but they are not prepared and would need the same credit check first.
 **Sourcing note (from batch 2):** Page wording: 'Nearly 1,500 images from this file unit are available to view and download in the National Archives Catalog.' Keep 'one file unit'; don't say it's every Apollo 11 photo. The film and lens details are for this one frame (catalog ID 255-AMP-AS11-40-5903_alt), not for all the photos.
 
@@ -200,7 +202,7 @@ Source: Apollo in Real Time (link in bio).
 
 **Source:** https://apolloinrealtime.org/11
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#telemetry
-**Image:** `apollo-week-2-images/dec-12-mission-control.jpg` — NASA photograph of Mission Control celebrating at the end of the mission (GPN-2002-000033), public domain, via Wikimedia Commons. The batch rule for this post stands: no screenshots or clips of Apollo in Real Time's synchronised footage. A period NASA photo was prepared instead of the batch's text-card fallback.
+**Image:** `week-2-images/dec-12-mission-control.jpg` — NASA photograph of Mission Control celebrating at the end of the mission (GPN-2002-000033), public domain, via Wikimedia Commons. The batch rule for this post stands: no screenshots or clips of Apollo in Real Time's synchronised footage. A period NASA photo was prepared instead of the batch's text-card fallback.
 **Carousel plan:** Single image, as the batch copy specifies (text-card fallback noted there).
 **Sourcing note (from batch 2):** Site wording: '11,000 hours of Mission Control audio', '240 hours of space-to-ground audio', '2,000 photographs', 'These 50 channels of Mission Control audio ... total over 11,000 hours'. The credits are the site's own. Its Thanks section credits 'Dr. John Hansen and the National Science Foundation 30-track Mission Control audio digitization', the work post 5 covers (the UT Dallas article names Hansen as its lead), so the two posts can run as a pair. The site itself doesn't name UT Dallas, so attribute the university link to the UT Dallas article.
 
@@ -232,6 +234,6 @@ Source: LROC, "Apollo 11: Temporal Traverse" (link in bio).
 
 **Source:** https://lroc.im-ldi.com/featured_sites/59
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#equipment
-**Image:** `apollo-week-2-images/dec-13-lroc-site.jpg` — LROC image of the Apollo 11 landing site and West Crater, via Wikimedia Commons (public domain); credit line NASA/GSFC/Arizona State University, as the batch note requires checking. The crop keeps the image's own "Apollo 11 Site" label in frame. The caption names no hardware, per the batch sourcing note.
+**Image:** `week-2-images/dec-13-lroc-site.jpg` — LROC image of the Apollo 11 landing site and West Crater, via Wikimedia Commons (public domain); credit line NASA/GSFC/Arizona State University, as the batch note requires checking. The crop keeps the image's own "Apollo 11 Site" label in frame. The caption names no hardware, per the batch sourcing note.
 **Carousel plan:** Single image, as the batch copy specifies.
 **Sourcing note (from batch 2):** Coordinates, time, '21.5 hours on the lunar surface' and the single EVA are from the page text. The traverse playback, flip book and image tabs load with JavaScript, so a plain fetch saw the controls but not the pictures; open the page in a browser before posting. Don't name hardware visible in the images (descent stage, tracks, experiments): that was the Dec 6 Instagram issue last time, and this page's text doesn't name any. The page also says '21.5 kg of lunar samples'; that's not used here because the site and batch 1 use NASA's '48 pounds', and the two figures don't match exactly.

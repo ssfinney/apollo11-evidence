@@ -1,14 +1,14 @@
 # Apollo 11 Evidence — Week 2 image credits
 
-One image per Instagram post, 1080×1350, prepared for Week 2 (December 7–13, 2026). All are cropped/resized from the sources below; no other alteration, except the December 7 frame as noted. Credit lines are the lines to run with each post.
+One image per Instagram post, 1080×1350, prepared for Week 2 (December 7–13, 2026). All are cropped/resized from the sources below; no other alteration, except the December 7 frame and the December 10 credit overlay, as noted. Credit lines are the lines to run with each post.
 
 ## dec-07-16mm-frame.jpg — Monday, December 7 ("The 16 mm camera")
 
-- **What it is:** A frame from the Apollo 11 lunar landing 16 mm sequence-camera film, taken during the descent.
+- **What it is:** A frame from the Apollo 11 16 mm sequence-camera landing film. The compiled clip runs from about 50,000 ft to one minute after touchdown, so don't describe the frame as mid-descent.
 - **Source:** NASA History, Apollo 11 Video Library — https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html (compiled landing clip hosted there).
 - **License:** Public domain. The library states: "The video clips are in the public domain. Credits to those who did the digitization would be appreciated." (The library credits its MPEG clips to Ken Glover and its QuickTime clips to Gerald Megason.)
 - **Credit line:** NASA History / Apollo Lunar Surface Journal, Apollo 11 Video Library (public domain).
-- **Processing note:** The library's compiled clip presents the film rotated 45°. This frame was rotated upright, cropped, and upscaled from the 720×720 clip to 1080×1350, so it is softer than the week's other images.
+- **Processing note:** The library's compiled clip presents the film rotated 45°. This frame was rotated upright, cropped, and upscaled from the 720×720 clip to 1080×1350, so it is softer than the week's other images. Recropped Dec 3 to remove light strips left on the left and right edges by the rotation.
 
 ## dec-08-columbia.jpg — Tuesday, December 8 ("The spacecraft you can visit")
 
@@ -26,10 +26,11 @@ One image per Instagram post, 1080×1350, prepared for Week 2 (December 7–13, 
 
 ## dec-10-agc.jpg — Thursday, December 10 ("The flight software, page by page")
 
-- **What it is:** An Apollo Guidance Computer, photographed at the Computer History Museum.
-- **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Apollo_Guidance_Computer_(AGC).jpg (originally Flickr: https://www.flickr.com/photos/jurvetson/48877874981/)
-- **License:** CC BY 2.0. Photographer: Steve Jurvetson.
-- **Credit line:** Photo by Steve Jurvetson (CC BY 2.0), via Wikimedia Commons. The CC BY license requires this attribution to run with the image.
+- **What it is:** The Apollo Guidance Computer and navigation system (IMU ball, cooling and interconnects) from the second lunar module, LM-2. The photographer's Flickr title and description say this and place it in Future Ventures' Space Collection. Neither gives a location, so don't name a museum.
+- **Source:** Flickr — https://www.flickr.com/photos/jurvetson/48877874981/ (also on Wikimedia Commons as https://commons.wikimedia.org/wiki/File:Apollo_Guidance_Computer_(AGC).jpg)
+- **License:** CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Photographer: Steve Jurvetson.
+- **Processing note:** Cropped to 4:5, then recropped Dec 3 to cut out a partly cropped placard; the credit line is printed in the bottom-right corner.
+- **Credit line:** Photo: Steve Jurvetson, CC BY 2.0 (creativecommons.org/licenses/by/2.0), cropped. CC BY requires this to run with the image: it is on the image, and the Instagram caption carries it. Add it to the X and Bluesky posts too if there's room, or as the first reply.
 
 ## dec-11-as11-40-5903.jpg — Friday, December 11 ("Nearly 1,500 photos, free to download")
 
