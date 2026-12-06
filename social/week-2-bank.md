@@ -9,7 +9,7 @@ Seven days, Monday December 7 to Sunday December 13, 2026, for X (@apolloevidenc
 - The UT Dallas audio post (batch 2, post 5, "170 years of listening") is **not** in Week 2. It is being spaced weeks later, as decided.
 - The National Archives post (batch 2, post 4) sits on Friday December 11, five days clear of the December 6 post, as decided.
 
-**Held back from batch 2:** post 2 ("Two finds in Australia") and post 8 ("What the reflectors have measured") are ready-made spares if a day needs swapping; post 5 (UT Dallas) is held for a later week, not a spare for this one.
+**Held back from batch 2:** post 2 ("Two finds in Australia") and post 7 ("The spacecraft you can visit", Columbia) are ready-made spares for a later week; post 5 (UT Dallas) is held for a later week, not a spare for this one. Post 8 ("What the reflectors have measured") now runs Tuesday December 8 in place of post 7, which repeated the December 5 post. Columbia's "on display" recheck still applies whenever it runs; its prepared image `week-2-images/dec-08-columbia.jpg` stays in the folder for that.
 
 **How to read the counts.** Same conventions as batches 1 and 2. X and Bluesky counts are for the post text alone. Add the link on X (it counts as 23 characters plus a space); all X versions leave room for it. On Bluesky, add the link as a link card or a first reply. Instagram captions say "link in bio".
 
@@ -47,37 +47,39 @@ Source: NASA History, Apollo 11 Video Library (link in bio).
 **Carousel plan:** Single image, as the batch copy specifies.
 **Sourcing note (from batch 2):** Page wording: 'It ran at 6 frames per second for the landing and was fitted with a 10mm wide-angle lens' and 'Buzz set the 16mm DAC (data acquisition camera, or sequence camera) to run at one frame per second.' The page doesn't say where in the cabin the camera was mounted, so don't add it. Don't claim a running time or frame count.
 
-## Tuesday, December 8, 2026 — The spacecraft you can visit
+## Tuesday, December 8, 2026 — What the reflectors have measured
 
-*(Batch 2, post 7.)*
+*(Batch 2, post 8. Swapped in Dec 6 for batch 2 post 7, Columbia, which repeated the Saturday December 5 post. Stephen chose the swap on Dec 3; Muse agreed on issue #39.)*
 
 **X** (214 + link)
 
-Columbia, the command module the Apollo 11 crew lived in for most of the mission, is on display at the Smithsonian's National Air and Space Museum. It weighs 9,130 lb, and the museum offers a downloadable 3D model.
+The laser reflectors on the Moon do more than prove a point. Ranging to them showed the Moon is receding from Earth at 3.8 cm a year, from tides. Over 57 years the precision has gone from decimeters to millimeters.
 
-**Bluesky** (259)
+**Bluesky** (293)
 
-Columbia, the command module the Apollo 11 crew lived in for most of the mission, is on display in the Destination Moon gallery at the National Air and Space Museum in Washington. It weighs 9,130 lb, and the museum's page offers a downloadable 3D model of it.
+The laser reflectors on the Moon do real science. Ranging to them measured the Moon receding from Earth at 3.8 cm a year, caused by tidal dissipation. The data now span over 57 years, precision has gone from decimeters to millimeters, and it's one of the strongest tests of general relativity.
 
 **Instagram caption**
 
-The spacecraft is in a museum, and you can download it. 🏛️
+The mirrors on the Moon are still doing science. 🌍↔️🌕
 
-Apollo 11's command module Columbia, no. 107, built by North American Rockwell, was the crew's living quarters for most of the mission. The museum lists it at 8 ft 11 in × 12 ft 10 in and 9,130 lb, built mainly from aluminum alloy, stainless steel and titanium.
+Retroreflectors were placed near the landing sites of Apollo 11, 14 and 15 and the Soviet Luna 17 and 21 missions between 1969 and 1973. Lunar laser ranging has produced data continuously for over 57 years, and its precision has improved from several decimeters in the early days to sub-centimeter, even millimeter, level today.
 
-It was transferred to the Smithsonian in 1971 after a NASA-sponsored tour of American cities, and today it's on display in the Destination Moon gallery at the National Air and Space Museum in Washington, DC.
+One of its earliest major results: the Moon is moving away from Earth at about 3.8 cm a year, caused by tidal dissipation in the Earth-Moon system.
 
-The museum's object page also offers a 3D model of the capsule you can download and inspect yourself.
+Laser ranging has also become one of the strongest tools for testing Einstein's general relativity in the solar system, including fine tests of the equivalence principle.
 
-Source: Smithsonian National Air and Space Museum, "Apollo 11 Command Module Columbia" (link in bio).
+Source: International Laser Ranging Service, "Lunar Laser Ranging contributions" (link in bio).
 
-#Apollo11 #Smithsonian #NASM #SpaceHistory
+#Apollo11 #Physics #Relativity #Astronomy
 
-**Source:** https://airandspace.si.edu/collection-objects/command-module-apollo-11/nasm_A19700102000
+**Alt text:** Diagram on a starry black background: a blue and green Earth at left, a gray Moon at right, a gold laser line going out to the Moon and a dashed orange line coming back. Large text reads 3.8 cm / year; an arrow under the Moon is labeled moving away. Smaller text: Over 57 years of data. Precision: decimeters to millimeters. Diagram not to scale.
+
+**Source:** https://ilrs.gsfc.nasa.gov/science/scienceContributions/lunar.html
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#equipment
-**Image:** `week-2-images/dec-08-columbia.jpg` — Smithsonian photo of Columbia (NASM-98-16042), Eric Long, CC0, via Wikimedia Commons. This answers the batch note's condition: the object record is Open Access (CC0), so the museum's own photo is usable with credit.
-**Carousel plan:** Single image, as the batch copy specifies.
-**Sourcing note (from batch 2):** Page wording: 'the living quarters for the three-person crew during most of the first crewed lunar landing mission' and 'Overall: 8 ft. 11 in. × 12 ft. 10 in., 9130lb.' The page doesn't say which dimension is height, so the caption gives them as the museum does; don't relabel them 'tall' or 'across'. Don't say Columbia 'carried the crew home'; true history, but not on this page. 'On display' is current as of Dec 1, 2026; recheck before posting.
+**Image:** `week-2-images/dec-08-lunar-laser-ranging.jpg` — an original diagram card made for this post: Earth, Moon, a laser line out and back, '3.8 cm / year'. No agency logos or third-party art, as the batch copy specifies.
+**Carousel plan:** Single image.
+**Sourcing note (from batch 2):** These results are for lunar laser ranging as a whole, which uses all the reflectors (Apollo and Lunokhod), not only Apollo 11's. Don't say 'Apollo 11's mirror showed'. The page gives one date range for all five deployments, so don't say which came first from this source alone. The ILRS describes itself as 'a service of the International Association of Geodesy'; NASA Goddard hosts the site, so don't call it NASA's. The page says '57 years' and was last modified Sep 30, 2026. The page doesn't mention the Moon's core, so don't add it.
 
 ## Wednesday, December 9, 2026 — Why the lost tapes mattered
 
