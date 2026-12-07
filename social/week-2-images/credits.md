@@ -10,7 +10,16 @@ One image per Instagram post, 1080×1350, prepared for Week 2 (December 7–13, 
 - **Credit line:** NASA History / Apollo Lunar Surface Journal, Apollo 11 Video Library (public domain).
 - **Processing note:** The library's compiled clip presents the film rotated 45°. This frame was rotated upright, cropped, and upscaled from the 720×720 clip to 1080×1350, so it is softer than the week's other images. Recropped Dec 3 to remove light strips left on the left and right edges by the rotation.
 
-## dec-08-columbia.jpg — Tuesday, December 8 ("The spacecraft you can visit")
+## dec-08-lunar-laser-ranging.jpg — Tuesday, December 8 ("What the reflectors have measured")
+
+- **What it is:** An original diagram card made for this post: Earth, the Moon, a laser pulse out and reflected back, and "3.8 cm / year" with "moving away" under the Moon. Footer text: "Over 57 years of data. Precision: decimeters → millimeters." and "Diagram not to scale."
+- **Source:** Made for this project. The figures on the card come from the post's source, the International Laser Ranging Service's "Lunar Laser Ranging contributions" page — https://ilrs.gsfc.nasa.gov/science/scienceContributions/lunar.html
+- **License:** Original work for Apollo 11 Evidence; no third-party images, agency logos or photos used.
+- **Credit line:** None needed.
+
+## dec-08-columbia.jpg — spare, no longer runs December 8 ("The spacecraft you can visit")
+
+Kept for a later week; Columbia's "on display" recheck applies when it runs.
 
 - **What it is:** Command module Columbia on display at the National Air and Space Museum (NASM-98-16042).
 - **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Apollo_11_Command_Module_Columbia_(NASM-98-16042).jpg (Smithsonian object record: https://www.si.edu/object/nasm_A19700102000)
