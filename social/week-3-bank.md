@@ -17,9 +17,9 @@ Seven days, Monday December 14 to Sunday December 20, 2026, for X (@apolloeviden
 
 **How to read the counts.** Same conventions as batches 1 and 2. X and Bluesky counts are for the post text alone. Add the link on X (it counts as 23 characters plus a space); all X versions leave room for it. On Bluesky, add the link as a link card or a first reply. Instagram captions say "link in bio".
 
-**Images.** One image per day, 1080×1350 (4:5), full-bleed, per the standing rule on issue #41. Three are prepared in `week-3-images/` (the Danuri and reflector cards, and the Hamilton photo). The four photo crops (Monday to Thursday) are **not yet prepared**: the source photos and their licenses are checked, but full-resolution originals couldn't be downloaded from this session, so each needs cropping from the original file named under its day. Full source, license and credit lines for all seven are in `week-3-images/credits.md`.
+**Images.** One image per day, 1080×1350 (4:5), full-bleed, per the standing rule on issue #41. All seven are prepared in `week-3-images/` (added Dec 10: the Monday to Wednesday photo crops and a Thursday text card). The three photo crops were made from the largest copy this session could view, not the full-resolution originals, so they are slightly upscaled (about 1.2× to 1.7×) and a little soft; Muse may prefer to re-crop from the originals named under each day. Full source, license and credit lines for all seven are in `week-3-images/credits.md`.
 
-**Approval.** On your go-ahead, each approved day is loaded into Buffer in the established daily order as its channel slots free up, and each scheduled slot is confirmed before the next day is loaded.
+**Approval.** On your go-ahead, each approved day is loaded into Buffer in the established daily order as its channel slots free up, and each scheduled slot is confirmed before the next day is loaded. As of Dec 10 Buffer shows a 10-post scheduled limit with 4 posts queued on each channel (Dec 10–13). If that limit is per channel, as it appears, 6 of the 7 days fit on each channel today and all 7 fit from about Friday, Dec 11, once that day's posts go out.
 
 ## Monday, December 14, 2026 — 48 pounds, 142 scientists, nine countries
 
@@ -47,7 +47,7 @@ Source: NASA History, "50 Years Ago: Apollo 11 Lunar Science Conference" (link i
 
 **Source:** https://www.nasa.gov/history/50-years-ago-apollo-11-lunar-science-conference
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#data
-**Image:** `week-3-images/dec-14-sample-10003.jpg` — **to prepare.** NASA photo S69-45009, Apollo 11 sample 10003 (NASA Johnson Space Center, public domain). Portrait original (3776×5581), so a 4:5 crop keeps the whole rock. Its Wikimedia Commons record ("LUNAR SAMPLES - APOLLO XI - MSC (S69-45009)") was checked through a mirror of that record only; confirm the license on the Commons page itself when downloading.
+**Image:** `week-3-images/dec-14-sample-10003.jpg` — NASA photo S69-45009, Apollo 11 sample 10003 in the Lunar Receiving Laboratory (NASA Johnson Space Center, public domain). 4:5 crop of the portrait original; the whole rock and the "# 10003 R" label are in frame. License confirmed on the Wikimedia Commons page itself on Dec 10.
 **Sourcing note (rechecked Dec 9):** The NASA page (dated Jan 7, 2020) gives 48 pounds; "142 principal investigators from the US and eight other countries"; January 5–8, 1970 at the Albert Thomas Exhibit and Convention Center in Houston; and "three minerals not found on Earth". Keep "then unknown on Earth": these minerals have since been found in Earth rocks too.
 
 ## Tuesday, December 15, 2026 — A British observatory was listening
@@ -77,7 +77,7 @@ Photo (2007): the Lovell Telescope, by Mike Peel; Jodrell Bank Centre for Astrop
 
 **Source:** https://www.jodrellbank.net/explore/stories/the-moon-landing-and-jodrell-bank/
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#independent
-**Image:** `week-3-images/dec-15-lovell-telescope.jpg` — **to prepare.** "Lovell Telescope 16" on Wikimedia Commons (3888×2592, June 16, 2007). Landscape original: take the 4:5 crop from the dish and feed antenna, not the center, which is mostly sky.
+**Image:** `week-3-images/dec-15-lovell-telescope.jpg` — "Lovell Telescope 16" on Wikimedia Commons (June 16, 2007, CC BY-SA 4.0). 4:5 crop on the dish and the feed antenna; the credit line in the caption covers it.
 **Sourcing note (rechecked Dec 9):** The page says Lovell's team "kept their attentions on both crafts, witnessing the Eagle Lander touching down and the crash of Luna 15", and "Transmissions from the Apollo 11 astronauts can also be heard in the background." The photo is from 2007, so the credit line dates it; don't present it as a 1969 photo.
 
 ## Wednesday, December 16, 2026 — Why the flag looks windblown
@@ -104,7 +104,7 @@ Source: NASA NSSDC, Apollo 11 30th anniversary image page (link in bio).
 
 **Source:** http://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_11_30th.html
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#claims-title
-**Image:** `week-3-images/dec-16-flag-as11-40-5875.jpg` — **to prepare.** NASA photo AS11-40-5875, the photo the caption describes (NASA, public domain; NSSDC hosts it at nssdc.gsfc.nasa.gov/planetary/lunar/images/as11_40_5875.jpg). Square original: check that both Aldrin and the whole flag survive the 4:5 crop.
+**Image:** `week-3-images/dec-16-flag-as11-40-5875.jpg` — NASA photo AS11-40-5875, the photo the caption describes (NASA, public domain; from NSSDC's copy). 4:5 crop of the square original; Aldrin and the whole flag are in frame.
 **Sourcing note (rechecked Dec 9):** Every line is from the NSSDC caption. The site adds that there was no air to move the flag; that isn't on the cited page, so it stays out.
 
 ## Thursday, December 17, 2026 — What survived the lost tapes
@@ -133,7 +133,7 @@ Source: NASA Goddard SVS, "NASA Releases Preview Partially Restored Apollo 11 Vi
 
 **Source:** https://svs.gsfc.nasa.gov/10451/
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#film
-**Image:** `week-3-images/dec-17-restored-still.jpg` — **to prepare.** A still from the restored clips on the same SVS page (credit: NASA/Goddard Space Flight Center). The stills are 16:9, so check each candidate (the page also has a first-step comparison still) and pick one whose subject survives a 4:5 crop; avoid any frame showing the NASA insignia. If none survives the crop, use a text card instead of letterboxing (issue #41).
+**Image:** `week-3-images/dec-17-restored-video-card.jpg` — original text card (release date, 15 clips, Lowry Digital), using only facts from the SVS page. The restored clips are broadcast-format video, too low in resolution for a 4:5 crop without heavy upscaling, so the card stands in for a still, as issue #41 allows.
 **Sourcing note (rechecked Dec 9):** The SVS page confirms the Thursday, July 16, 2009 release, the 15 memorable moments, Lowry Digital of Burbank, Calif., and the credit line. The broadcast tapes, kinescopes and 16 mm film line comes from the site's 'What survives' list. Runs eight days after the Dec 9 slow-scan post, which also covers the lost tapes; this one is the follow-up, not a repeat.
 
 ## Friday, December 18, 2026 — The 1202 alarm

@@ -1,37 +1,38 @@
 # Apollo 11 Evidence — Week 3 image credits
 
-One image per Instagram post, 1080×1350 (4:5), full-bleed, for Week 3 (December 14–20, 2026). Three are prepared here. The four marked **to prepare** have their source and license checked, but the files still need cropping from the full-resolution originals, following the standing rule on issue #41 (check the subject survives the crop; pick another crop or photo rather than letterbox). Credit lines are the lines to run with each post.
+One image per Instagram post, 1080×1350 (4:5), full-bleed, for Week 3 (December 14–20, 2026). All seven are prepared here, following the standing rule on issue #41 (subject survives the crop; no letterboxing). The Monday to Wednesday crops (added Dec 10) were made from the largest copy viewable in this session, not the full-resolution originals, so each is slightly upscaled and a little soft; re-cropping from the original named below would sharpen them. Credit lines are the lines to run with each post.
 
-## dec-14-sample-10003.jpg — Monday, December 14 ("48 pounds, 142 scientists, nine countries") — to prepare
+## dec-14-sample-10003.jpg — Monday, December 14 ("48 pounds, 142 scientists, nine countries")
 
 - **What it is:** NASA photo S69-45009 of Apollo 11 lunar sample 10003.
 - **Source:** Wikimedia Commons, "File:LUNAR SAMPLES - APOLLO XI - MSC (S69-45009).jpg" (3776×5581, portrait).
-- **License:** Public domain (NASA Johnson Space Center). Checked through a mirror of the Commons record only; confirm on the Commons page itself when downloading.
+- **License:** Public domain (work of NASA; author NASA Johnson Space Center), confirmed on the Commons page itself on Dec 10. Photo ID S69-45009, taken July 28, 1969 per Commons.
+- **Crop:** 4:5 from a 901×1332 view of the original, upscaled about 1.2×. Rock and "# 10003 R" label in frame.
 - **Credit line:** NASA.
 
-## dec-15-lovell-telescope.jpg — Tuesday, December 15 ("A British observatory was listening") — to prepare
+## dec-15-lovell-telescope.jpg — Tuesday, December 15 ("A British observatory was listening")
 
 - **What it is:** The Lovell Telescope at Jodrell Bank Observatory, photographed June 16, 2007.
 - **Source:** Wikimedia Commons — https://commons.wikimedia.org/wiki/File:Lovell_Telescope_16.jpg (3888×2592, landscape).
 - **License:** CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Author line: "Mike Peel; Jodrell Bank Centre for Astrophysics, University of Manchester." The file page asks for attribution as per that line. A crop is a derivative, so it is shared under the same license.
 - **Credit line:** Photo (2007): the Lovell Telescope, by Mike Peel; Jodrell Bank Centre for Astrophysics, University of Manchester. CC BY-SA 4.0. (Already in the Instagram caption.)
-- **Crop note:** The center of the frame is mostly sky. Crop from the dish and the feed antenna.
+- **Crop:** 4:5 on the dish and the feed antenna, from a 1344×896 view of the original, upscaled about 1.5×.
 
-## dec-16-flag-as11-40-5875.jpg — Wednesday, December 16 ("Why the flag looks windblown") — to prepare
+## dec-16-flag-as11-40-5875.jpg — Wednesday, December 16 ("Why the flag looks windblown")
 
 - **What it is:** NASA photo AS11-40-5875, Aldrin with the flag; the photo whose caption the post quotes.
 - **Source:** NASA NSSDC — https://nssdc.gsfc.nasa.gov/planetary/lunar/images/as11_40_5875.jpg (linked from the Apollo 11 30th anniversary page the post cites).
 - **License:** Public domain (NASA).
 - **Credit line:** NASA.
-- **Crop note:** Square original. Check that Aldrin and the whole flag survive the 4:5 crop.
+- **Crop:** 4:5 from NSSDC's 796×801 copy, upscaled about 1.7×, so it is the softest of the three. Aldrin and the whole flag in frame.
 
-## dec-17-restored-still.jpg — Thursday, December 17 ("What survived the lost tapes") — to prepare
+## dec-17-restored-video-card.jpg — Thursday, December 17 ("What survived the lost tapes")
 
-- **What it is:** A still from NASA's 2009 partially restored Apollo 11 video.
-- **Source:** NASA Goddard Scientific Visualization Studio — https://svs.gsfc.nasa.gov/10451/
-- **License:** NASA imagery, public domain. The page's credit: NASA/Goddard Space Flight Center.
-- **Credit line:** NASA/Goddard Space Flight Center.
-- **Crop note:** The stills are 16:9. Use one only if its subject survives a 4:5 crop, and avoid any frame showing the NASA insignia. Otherwise make a text card instead of letterboxing.
+- **What it is:** Original text card: July 16, 2009 release, 15 partially restored clips of the July 20, 1969 moonwalk, Lowry Digital of Burbank, California, free to watch and download.
+- **Source of the facts:** NASA Goddard Scientific Visualization Studio — https://svs.gsfc.nasa.gov/10451/ (rechecked Dec 10).
+- **License:** Original card; no third-party imagery or logos.
+- **Credit line:** None needed. The caption already names the source.
+- **Why a card:** The restored clips are broadcast-format video, too low in resolution for a 4:5 crop without heavy upscaling, so the card stands in for a still rather than letterboxing.
 
 ## dec-18-margaret-hamilton.jpg — Friday, December 18 ("The 1202 alarm")
 
