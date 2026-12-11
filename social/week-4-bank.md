@@ -22,8 +22,8 @@ Seven days, Monday December 21 to Sunday December 27, 2026, for X (@apolloeviden
 
 ## What's new this week (for Muse)
 
-1. **Instagram is Reels-first.** The account is public with zero followers and zero views so far, and the engagement playbook found Reels give the most reach to non-followers. Four of seven Instagram slots are Reels. Each Reel below has a shot list built only from public domain NASA footage: three from NASA's Apollo 11 Video Library, which the site already cites, and one from NASA's Earthrise visualization. Where no cited footage fits (Dec 21, 26, 27), the slot is a carousel of original diagram cards, which are in `week-4-images/`.
-2. **Who cuts the Reels.** Claude could not download the clips: this session's network blocks history.nasa.gov and svs.gsfc.nasa.gov. So the Reels are scripts and shot lists, not video files. Muse (or Stephen) would cut them. Each is a single clip, trimmed, with on-screen text, so any phone editor (Instagram's own, CapCut, Edits) will do. See "How to cut the Reels" below.
+1. **Instagram is Reels-first.** Stephen asked for Week 4 to be Reels-first, so on four days the Reel is that day's noon Instagram post, in place of a static post. That keeps Week 4 inside Buffer's 10-per-channel cap. Issue #43's second-slot reels (2–3 a week alongside the statics) are separate and start in Week 3. The account is public with zero followers and zero views so far, and the engagement playbook found Reels give the most reach to non-followers. Four of seven Instagram slots are Reels. Each Reel below has a shot list built only from public domain NASA footage: three from NASA's Apollo 11 Video Library, which the site already cites, and one from NASA's Earthrise visualization. Where no cited footage fits (Dec 21, 26, 27), the slot is a carousel of original diagram cards, which are in `week-4-images/`.
+2. **Who cuts the Reels.** As issue #43 splits the work: Claude writes the scripts, on-screen text, asset list and credits here; Muse renders the MP4s in its own workspace (they stay out of git) and checks the Buffer-to-Instagram path with the first file. Claude couldn't download the clips anyway (this session's network blocks history.nasa.gov and svs.gsfc.nasa.gov). Each Reel is one clip, trimmed, with on-screen text. See "How to cut the Reels" below.
 3. **Links go in the first reply on X**, per the playbook (Buffer's data: link posts from small accounts get almost no reach on X). Each X post below is text only; the **X first reply** line under it holds the link. If Buffer can't post a first reply on X, put the link back in the post (it counts 23 characters plus a space). Five of the seven still fit; Dec 24 and Dec 25 would then need their hashtag dropped and a few words trimmed.
 4. **Bluesky gets media.** On Reel days Bluesky gets the same video (Bluesky takes video up to 10 minutes and 300 MB). On carousel days it gets the first card. A Bluesky post can't carry a video or image and a link card at once, so the link goes in a first reply there too. Bluesky counts are for the text alone and all are under 300.
 5. **Hashtags.** X and Bluesky posts now carry one or two hashtags each (they had none). Instagram keeps 3–5. The counts include the hashtags.
@@ -42,14 +42,14 @@ Changing Buffer, adding channels, upgrading or creating a Page is Stephen's call
 
 **C. Reel layout.** The footage is 4:3 TV or 16 mm, so a 9:16 Reel either crops hard into it or sits the clip in the middle with text above and below. Issue #41's full-bleed rule is for still images; Claude suggests clip in the middle, text panels top and bottom, rather than cropping the astronauts out. Agree?
 
-**D. Instagram's originality rule.** Instagram doesn't recommend reposted content without material edits. NASA clips with our own cut, on-screen text and captions should count as edited, but this is untested.
+**D. Instagram's originality rule.** (Who cuts the Reels is settled by issue #43: Muse renders.) Instagram doesn't recommend reposted content without material edits. NASA clips with our own cut, on-screen text and captions should count as edited, but this is untested.
 
 ## How to cut the Reels
 
-- **Format:** 1080×1920 (9:16), 30 fps, H.264 MP4, under 60 seconds. Bluesky and Facebook take the same file.
+- **Format:** 1080×1920 (9:16), 30 fps, H.264 MP4, under 30 seconds (issue #43's target), with the hook on screen in the first two seconds. Bluesky and Facebook take the same file.
 - **Layout:** clip centered at full width (about 1080×810 for 4:3), dark top panel for the on-screen text, dark bottom panel for the source line, in the cards' style (dark background, cream serif headline, small "APOLLO 11 EVIDENCE" mark).
 - **Audio:** the clip's own NASA audio only. No added music: it keeps rights simple and the original audio is the point.
-- **Captions on screen:** each line below stays up 3–4 seconds. Burn in subtitles where the clip has speech.
+- **Captions on screen:** each line stays up long enough to read at a glance; the timings below are a guide. Burn in subtitles where the clip has speech.
 - **Credits:** the video library asks that digitizers be credited. Each clip's credit line is under its day; put it in the caption.
 - **Cover:** the first on-screen line over a still from the clip.
 - **Alt text** for Bluesky is under each day.
@@ -112,14 +112,14 @@ Apollo 11 left a mirror on the Moon. On August 1, 1969, eleven days after it was
 
 **Instagram — Reel** ("There's a mirror on the Moon")
 
-*Clip:* NASA Apollo 11 Video Library, TV clip at 110:58:16 (`a11.v1105816.mov`, QuickTime, 50 s), described on the page as "Buzz emerges from behind the lunar module carrying the Early Apollo Scientific Experiments Package". Use the whole clip.
+*Clip:* NASA Apollo 11 Video Library, TV clip at 110:58:16 (`a11.v1105816.mov`, QuickTime, 50 s), described on the page as "Buzz emerges from behind the lunar module carrying the Early Apollo Scientific Experiments Package". Use the first 28–30 s.
 *On-screen text, in order:*
-1. (0–4 s) There's a mirror on the Moon.
-2. (4–10 s) July 20, 1969: Buzz Aldrin carries out the experiments, including a laser reflector.
-3. (10–18 s) 100 fused silica corner cubes in a 46 cm aluminum panel.
-4. (18–28 s) Aug 1, 1969: Lick Observatory bounces a laser off it and measures the Earth-Moon distance to centimeter accuracy.
-5. (28–40 s) Laser ranging still continues today.
-6. (40–50 s) Sources: IEEE milestone record; ILRS. NASA TV, Apollo 11 Video Library.
+1. (0–3 s) There's a mirror on the Moon.
+2. (3–9 s) July 20, 1969: Buzz Aldrin carries out the experiments, including a laser reflector.
+3. (9–14 s) 100 corner cubes in a 46 cm panel.
+4. (14–21 s) Aug 1, 1969: Lick Observatory bounces a laser off it.
+5. (21–26 s) Laser ranging still continues today.
+6. (26–30 s) Sources: IEEE milestone record; ILRS. NASA TV, Apollo 11 Video Library.
 
 *Caption:*
 
@@ -161,14 +161,14 @@ NASA's search for the lost tapes turned up two finds in Australia: a copy of a t
 
 **Instagram — Reel** ("The search didn't come back empty-handed")
 
-*Clip:* NASA Apollo 11 Video Library, TV clip at 109:23:38 (`a11.v1092338.mov`, QuickTime, 55 s), "Television clip of Neil's first step." Use the whole clip.
+*Clip:* NASA Apollo 11 Video Library, TV clip at 109:23:38 (`a11.v1092338.mov`, QuickTime, 55 s), "Television clip of Neil's first step." Use 28–30 s that include the step.
 *On-screen text, in order:*
-1. (0–5 s) July 20, 1969. The first step, on NASA TV.
-2. (5–14 s) NASA's backup tapes of the raw slow-scan TV were later lost.
-3. (14–24 s) The search made two finds in Australia.
-4. (24–34 s) 1. A copy of a tape recorded at NASA's Sydney video switching center.
-5. (34–46 s) 2. A Super 8 film a Honeysuckle Creek technician shot of the slow-scan monitor.
-6. (46–55 s) Source: NASA, Apollo 11 Telemetry Data Recordings final report. Clip: NASA TV, Apollo 11 Video Library (not from the finds).
+1. (0–3 s) July 20, 1969. The first step, on NASA TV.
+2. (3–9 s) NASA's backup tapes of the raw slow-scan TV were later lost.
+3. (9–13 s) The search made two finds in Australia.
+4. (13–19 s) 1. A copy of a tape recorded at NASA's Sydney video switching center.
+5. (19–25 s) 2. A technician's Super 8 film of Honeysuckle Creek's slow-scan monitor.
+6. (25–30 s) Source: NASA, Apollo 11 Telemetry Data Recordings final report. Clip: NASA TV, Apollo 11 Video Library (not from the finds).
 
 *Caption:*
 
@@ -211,13 +211,13 @@ Christmas Eve 1968: coming around the Moon's far side for the fourth time, Apoll
 
 **Instagram — Reel** ("Earthrise, as the crew heard it")
 
-*Clip:* NASA Scientific Visualization Studio, "Earthrise in 4K" (ID 4593, Dec 21, 2018), a reconstruction made from Lunar Reconnaissance Orbiter data with the Apollo 8 onboard audio and narration by Andrew Chaikin. It runs about three minutes, 16:9. The SVS page has no vertical version; download the 1080p MP4 (or the 115 MB Twitter 720p file). No timestamps here: Claude couldn't open the video. Cut 40–55 s that run from Borman starting the roll through Anders' "Oh my God, look at that picture over there!" to Lovell's "Take several of 'em!", with crew audio only (no narration). Crop 16:9 to the center for 9:16, or use the same middle-band layout.
+*Clip:* NASA Scientific Visualization Studio, "Earthrise in 4K" (ID 4593, Dec 21, 2018), a reconstruction made from Lunar Reconnaissance Orbiter data with the Apollo 8 onboard audio and narration by Andrew Chaikin. It runs about three minutes, 16:9. The SVS page has no vertical version; download the 1080p MP4 (or the 115 MB Twitter 720p file). No timestamps here: Claude couldn't open the video. Cut under 30 s that run from the roll through Anders' "Oh my God, look at that picture over there!" to Lovell's "Take several of 'em!", with crew audio only (no narration). Crop 16:9 to the center for 9:16, or use the same middle-band layout.
 *On-screen text, in order:*
 1. (first 4 s) December 24, 1968. Fourth time around the Moon.
-2. (over the roll) Apollo 8 is turning. Nobody has seen this yet.
+2. (over the roll) Apollo 8 is turning.
 3. (as Earth appears) Bill Anders: "Oh my God, look at that picture over there!"
 4. (over the photos) Jim Lovell: "Take several of 'em!"
-5. (last 6 s) NASA reconstruction from Lunar Reconnaissance Orbiter data and the crew's onboard audio. NASA's Scientific Visualization Studio.
+5. (last 4 s) NASA reconstruction from Lunar Reconnaissance Orbiter data and the crew's onboard audio. NASA's Scientific Visualization Studio.
 
 *Caption:*
 
@@ -262,13 +262,13 @@ Every Apollo 11 rock and soil sample has a catalog number in the 10000s, and you
 
 **Instagram — Reel** ("Every scoop got a number")
 
-*Clip:* NASA Apollo 11 Video Library, 16 mm film at 109:33:25 (`a11f.1093325.mov`, QuickTime, 44 s), described on the page as Buzz adjusting the sequence camera while Neil begins the contingency sample collection. Use the whole clip.
+*Clip:* NASA Apollo 11 Video Library, 16 mm film at 109:33:25 (`a11f.1093325.mov`, QuickTime, 44 s), described on the page as Buzz adjusting the sequence camera while Neil begins the contingency sample collection. Use the first 28–30 s.
 *On-screen text, in order:*
-1. (0–5 s) July 20, 1969. Neil Armstrong starts scooping.
-2. (5–14 s) Every Apollo 11 rock and soil sample got a catalog number in the 10000s.
-3. (14–26 s) You can look them up in the Lunar Sample Atlas, from the Lunar and Planetary Institute.
-4. (26–36 s) Lab photographs. Full-color microscope thin sections. Descriptions.
-5. (36–44 s) 16 mm film: NASA, Apollo 11 Video Library. Clip: Gerald Megason.
+1. (0–3 s) July 20, 1969. Neil Armstrong starts scooping.
+2. (3–10 s) Every Apollo 11 rock and soil sample got a catalog number in the 10000s.
+3. (10–18 s) You can look them up in the Lunar Sample Atlas, from the Lunar and Planetary Institute.
+4. (18–25 s) Lab photographs. Full-color microscope thin sections. Descriptions.
+5. (25–30 s) 16 mm film: NASA, Apollo 11 Video Library. Clip: Gerald Megason.
 
 *Caption:*
 
