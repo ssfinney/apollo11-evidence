@@ -142,9 +142,9 @@ Source: Apollo 11 Lunar Surface Journal, memorials page and transcript.
 
 *(**New.** Needs Stephen's OK.)*
 
-**X** (228)
+**X** (220)
 
-Sixty years ago today, Gus Grissom, Ed White and Roger Chaffee died in a fire during a launch pad test of Apollo 1. When Apollo 11 landed two and a half years later, its crew left a patch from their mission on the Moon. #Apollo1
+Sixty years ago today, Gus Grissom, Ed White and Roger Chaffee died in a fire during a launch pad test of Apollo 1. When Apollo 11 landed two and a half years later, its crew left the Apollo 1 patch on the Moon. #Apollo1
 
 **X first reply:** Source: NASA, Apollo 1 https://www.nasa.gov/mission/apollo-1/
 

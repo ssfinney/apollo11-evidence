@@ -54,7 +54,7 @@ After the moonwalk, Buzz Aldrin noticed a circuit breaker with its end snapped o
 
 *Hook (pick one):*
 - **Recommended:** The knob that arms the engine just snapped off. Now what?
-- What fixed a broken switch on the Moon? Check your pocket.
+- Buzz Aldrin's fix for a broken switch on the Moon? Check your pocket.
 - "The end of it appears to be broken off." What was he talking about?
 
 *Call to action:* File 02: the mission report. Link in bio.
@@ -88,7 +88,7 @@ Sources: NASA, Apollo 11 Mission Report, page 16-18; Apollo 11 Lunar Surface Jou
 
 **Facebook Reel caption:** Back inside after the moonwalk, Buzz Aldrin found that the end of a circuit breaker had snapped off. It armed the engine that would lift them off the Moon. When the time came, he later wrote, "a felt-tipped pen fit into the slot." From Apollo 12 on, NASA put guards over them. Video: NASA film from before the landing, July 1969 (public domain; clip: Gary Neff). Sources in the comments. #Apollo11 #Engineering
 
-**Static fallback:** `week-8-images/jan-18-pen.jpg`. Alt text: Page 16-18 of NASA's Apollo 11 Mission Report, "Broken Circuit Breaker Knob," with the text "They used a pen."
+**Static fallback:** `week-8-images/jan-18-pen.jpg`. Alt text: Page 16-18 of NASA's Apollo 11 Mission Report, "Broken Circuit Breaker Knob," with the text "Aldrin's fix: a pen."
 **Source:** https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf (section 16.2.11, printed page 16-18, PDF page 297)
 **Also:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.posteva.html (112:56:28 to 112:57:41, and the commentary)
 **Also:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.launch.html (123:20:43 to 123:20:54)
