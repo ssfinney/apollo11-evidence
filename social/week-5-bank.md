@@ -181,7 +181,7 @@ The strip next to Buzz Aldrin is a sheet of aluminum foil, 1.4 meters by 0.3, fr
 
 The solar wind is a stream of charged particles from the Sun. For 77 minutes the foil sat in it while particles lodged in the metal. Then the crew took it down and brought it home. In the lab, it gave the first measurements of the makeup of the solar wind's noble gases.
 
-Photo: NASA, AS11-40-5873, taken by Neil Armstrong.
+Photo: NASA, AS11-40-5873, taken by Neil Armstrong (public domain).
 Source: European Space Agency, "First 'flag' on the Moon?"
 
 #Apollo11 #SpaceHistory #Switzerland #Physics
@@ -373,7 +373,7 @@ He took most of the moonwalk's photographs, and for years NASA told people there
 
 The film camera had him too. In a few seconds of 16 mm footage his visor is up and you can see his face.
 
-Photos: NASA, AS11-40-5903 (by Neil Armstrong) and AS11-40-5886 (by Buzz Aldrin).
+Photos: NASA, AS11-40-5903 (by Neil Armstrong) and AS11-40-5886 (by Buzz Aldrin), both public domain.
 Video: NASA 16 mm film, from NASA's Apollo 11 Video Library (public domain). Clips: Gerald Megason.
 Sources: Apollo 11 Lunar Surface Journal; NASA image article, "Neil Armstrong on the Lunar Surface."
 

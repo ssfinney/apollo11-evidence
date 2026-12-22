@@ -26,7 +26,7 @@ The "Firing time remaining, sec" chart, with a red box added around "Engine cuto
 2. Diagram of particles lodging in the foil. Marked "Diagram, not to scale."
 3. Timeline: put up, 77 minutes, back to Earth.
 
-- **Photo:** NASA — https://www.nasa.gov/image-detail/amf-as11-40-5873/ (public domain). Caption credit: "Photo: NASA, AS11-40-5873, taken by Neil Armstrong."
+- **Photo:** NASA — https://www.nasa.gov/image-detail/amf-as11-40-5873/ (public domain). Caption credit: "Photo: NASA, AS11-40-5873, taken by Neil Armstrong (public domain)."
 - **Facts from:** European Space Agency — https://www.esa.int/About_Us/ESA_history/First_flag_on_the_Moon. No ESA images are used.
 - **License:** Cards 2 and 3 are original work.
 
@@ -59,5 +59,5 @@ Figure 6-7, "Signal recorded when Astronaut Armstrong ascended the ladder of the
 
 Photo AS11-40-5886, cropped: Neil Armstrong at the lunar module. The fallback card adds a gold box around him.
 
-- **Photo:** NASA, by Buzz Aldrin — https://www.nasa.gov/image-article/neil-armstrong-lunar-surface/ (public domain). Caption credit: "Photo: NASA, AS11-40-5886, by Buzz Aldrin."
+- **Photo:** NASA, by Buzz Aldrin — https://www.nasa.gov/image-article/neil-armstrong-lunar-surface/ (public domain). Caption credit: "Photo: NASA, AS11-40-5886, by Buzz Aldrin (public domain)."
 - **Also used in the Reel:** `week-2-images/dec-11-as11-40-5903.jpg`, credited in that folder's `credits.md`.
