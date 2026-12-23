@@ -38,7 +38,7 @@ Photos and scans were captured from the source page in a browser on December 22,
 
 - `jan-09-crew-1.jpg`: photo or scan. NASA S69-16682, January 10, 1969. Scan: Kipp Teague. From Apollo 11 Image Library, https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html . License: NASA, public domain.
 - `jan-09-crew-2.jpg`: original work, no photo.
-- **Facts from:** https://www.nasa.gov/history/50-years-ago-nasa-names-apollo-11-crew/ ; https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html (photo S69-16682) (checked December 22, 2026).
+- **Facts from:** https://www.nasa.gov/history/50-years-ago-nasa-names-apollo-11-crew/ ; https://www.nasa.gov/history/55-years-ago-one-year-before-the-moon-landing/ (Collins replaced by Lovell) ; https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html (photo S69-16682) (checked December 22, 2026).
 
 ## Sunday, January 10 — 28 problems
 

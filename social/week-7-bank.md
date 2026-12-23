@@ -171,7 +171,7 @@ Near the end of the moonwalk, Neil Armstrong ran out of the TV picture. He was h
 
 He had a few minutes left, and there was a crater he wanted to see.
 
-Neil Armstrong had flown over it on the way down. Near the end of the moonwalk he picked up a camera, ran out of the TV picture and kept going for about 60 meters. He took photographs from the rim and came straight back, about three and a quarter minutes in all. He said later that he didn't want to spend much time on it.
+Neil Armstrong had flown over it on the way down. Near the end of the moonwalk he picked up a camera, ran out of the TV picture and kept going for about 60 meters. He took photographs from the rim and ran back, about three and a quarter minutes in all. He said later that he didn't want to spend much time on it.
 
 It was the farthest either astronaut went from the lander. NASA's Lunar Reconnaissance Orbiter has photographed the site from 24 kilometers up, and his path is there: out to the crater and back.
 
@@ -188,7 +188,7 @@ Sources: Apollo 11 Lunar Surface Journal; LROC. More from orbit in File 03, link
 **Also:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.clsout.html (111:10:49 and its commentary)
 **Footage:** https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html (111:10:49)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#equipment
-**Sourcing note (checked Dec 22):** The two sources measure differently: the journal says the crater is about 60 m east of the lander, LROC says about 50 m (164 ft). The copy uses the journal's figure with "about." LROC calls it "an unplanned excursion." The image was taken from 24 km; LROC published it March 7, 2012; the journal dates a 24 km image to November 5, 2011. LROC's images are free to use with the credit line; keep it in the caption.
+**Sourcing note (checked Dec 22):** "Ran" is Armstrong's own word ("I ran there and ran back"); the journal puts his pace at about 3.6 km/h, a loping stride and no faster than a walk on Earth, so don't call it a sprint. The two sources measure differently: the journal says the crater is about 60 m east of the lander, LROC says about 50 m (164 ft). The copy uses the journal's figure with "about." LROC calls it "an unplanned excursion." The image was taken from 24 km; LROC published it March 7, 2012; the journal dates a 24 km image to November 5, 2011. LROC's images are free to use with the credit line; keep it in the caption.
 
 ## Thursday, January 14, 2027 — The map was wrong
 
@@ -280,9 +280,9 @@ Before liftoff, Apollo 11's crew threw their backpacks out onto the Moon. The se
 
 **X first reply:** Source: Apollo 11 Lunar Surface Journal, 114:18:31 https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.posteva.html
 
-**Bluesky** (267) — image: `week-7-images/jan-16-backpacks-3.jpg`
+**Bluesky** (265) — image: `week-7-images/jan-16-backpacks-3.jpg`
 
-Before liftoff, Apollo 11's crew threw their backpacks out onto the Moon to save weight. The seismometer they'd left outside recorded each one hitting the ground, and Houston told them so. Neil Armstrong: "You can't get away with anything anymore, can you?" #Apollo11
+Before liftoff, Apollo 11's crew threw their backpacks out onto the Moon to make room. The seismometer they'd left outside recorded each one hitting the ground, and Houston told them so. Neil Armstrong: "You can't get away with anything anymore, can you?" #Apollo11
 
 **Bluesky first reply:** the same source link.
 **Bluesky alt text:** Quote card. Houston: "The passive seismic experiment recorded shocks when each PLSS hit the surface." Armstrong: "You can't get away with anything anymore, can you?" Houston: "No, indeed."
@@ -291,7 +291,7 @@ Before liftoff, Apollo 11's crew threw their backpacks out onto the Moon to save
 
 The boot that made this print is still on the Moon.
 
-After the moonwalk, Neil Armstrong and Buzz Aldrin had to lighten the ship. They opened the hatch once more and threw out what they no longer needed: both life-support backpacks, the boots they'd walked in, a used air canister and the trash.
+After the moonwalk, Neil Armstrong and Buzz Aldrin needed the room. They opened the hatch once more and threw out what they no longer needed: both life-support backpacks, the boots they'd walked in, a used air canister and the trash.
 
 They weren't the only ones paying attention. Out on the surface, the seismometer they had set up picked up the thump of each backpack. Houston had seen it on TV as well, and said so.
 
@@ -309,7 +309,7 @@ Source: Apollo 11 Lunar Surface Journal, transcript and flown suit pages.
 **Also:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html (photo AS11-40-5877)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#data
 **Images:** `week-7-images/`; credits in `credits.md`.
-**Sourcing note (checked Dec 22):** The words are Bruce McCandless's at 114:18:31 and Armstrong's at 114:18:47; the journal marks Armstrong's as a joke. PLSS is the backpack, short for portable life support system. The suit page says the boots were thrown out before liftoff and not returned. "To save weight" is the usual reason; the pages read say only that the jettison was mainly to get rid of the backpacks. The seismic trace itself isn't shown, so nobody will mix this up with December 31's.
+**Sourcing note (checked Dec 22):** The words are Bruce McCandless's at 114:18:31 and Armstrong's at 114:18:47; the journal marks Armstrong's as a joke. PLSS is the backpack, short for portable life support system. The suit page says the boots were thrown out before liftoff and not returned. The reason given is space: Armstrong said afterward that with everything in the cockpit there was "no place left for people to relax." Don't write "to save weight": the page doesn't say so. The seismic trace itself isn't shown, so nobody will mix this up with December 31's.
 
 ## Sunday, January 17, 2027 — The flag that isn't standing
 

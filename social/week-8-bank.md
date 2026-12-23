@@ -68,7 +68,7 @@ After the moonwalk, Buzz Aldrin noticed a circuit breaker with its end snapped o
 4. (10–14 s) It arms the engine that lifts them off the Moon.
 5. (14–18 s) Houston: leave it alone until it's time.
 6. (18–22 s) Aldrin, later: "Luckily, a felt-tipped pen fit into the slot."
-7. (22–26 s) Insert `reel-insert-jan-18-report.jpg`: NASA wrote it up. Guards went on from Apollo 12.
+7. (22–26 s) Insert `reel-insert-jan-18-report.jpg`: NASA wrote it up. Its plan: guards from Apollo 12 on.
 8. (26–29 s) File 02: the mission report. Link in bio.
 
 *Caption:*
@@ -79,14 +79,14 @@ Back inside after the moonwalk, Buzz Aldrin told Houston that the end of a circu
 
 When it was time, they looked for something to push it with. "Luckily, a felt-tipped pen fit into the slot," Aldrin wrote in his book Men from Earth. It went in, and stayed in.
 
-NASA's Mission Report has the entry: "Broken Circuit Breaker Knob." The likely cause was a bump from an oxygen pack while they got ready to go outside. From Apollo 12 on, the breakers had guards.
+NASA's Mission Report has the entry: "Broken Circuit Breaker Knob." The likely cause was a bump from an oxygen pack while they got ready to go outside. NASA said it would fit guards over the breakers from Apollo 12 on.
 
 Video: NASA film, July 1969, from NASA's Apollo 11 Video Library (public domain), shot before the landing. Clip: Gary Neff.
 Sources: NASA, Apollo 11 Mission Report, page 16-18; Apollo 11 Lunar Surface Journal. File 02, link in bio.
 
 #Apollo11 #BuzzAldrin #Engineering #SpaceHistory
 
-**Facebook Reel caption:** Back inside after the moonwalk, Buzz Aldrin found that the end of a circuit breaker had snapped off. It armed the engine that would lift them off the Moon. When the time came, he later wrote, "a felt-tipped pen fit into the slot." From Apollo 12 on, NASA put guards over them. Video: NASA film from before the landing, July 1969 (public domain; clip: Gary Neff). Sources in the comments. #Apollo11 #Engineering
+**Facebook Reel caption:** Back inside after the moonwalk, Buzz Aldrin found that the end of a circuit breaker had snapped off. It armed the engine that would lift them off the Moon. When the time came, he later wrote, "a felt-tipped pen fit into the slot." NASA said it would put guards over the breakers from Apollo 12 on. Video: NASA film from before the landing, July 1969 (public domain; clip: Gary Neff). Sources in the comments. #Apollo11 #Engineering
 
 **Static fallback:** `week-8-images/jan-18-pen.jpg`. Alt text: Page 16-18 of NASA's Apollo 11 Mission Report, "Broken Circuit Breaker Knob," with the text "Aldrin's fix: a pen."
 **Source:** https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf (section 16.2.11, printed page 16-18, PDF page 297)
@@ -121,7 +121,7 @@ One mission, scattered from the sea floor to an orbit around the Sun.
 - Third stage: sent past the Moon, now circling the Sun.
 - Eagle's lower half: right where it landed, and visible from lunar orbit.
 - Eagle's upper half: left in orbit around the Moon. Nobody knows what became of it.
-- Service module: broke up in the atmosphere on the way home, close enough for the crew to watch.
+- Service module: broke up in the atmosphere, closer to the crew than NASA had planned.
 - Columbia: the only part of the spacecraft that came home. It's in the Smithsonian's collection.
 
 Saturday: the engines on the sea floor. Sunday: the piece nobody can find.

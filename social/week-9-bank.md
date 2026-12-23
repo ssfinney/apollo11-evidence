@@ -54,7 +54,7 @@ There's a sign on the Moon. It's on the leg of Apollo 11's lander, behind the la
 *Hook (pick one):*
 - **Recommended:** What does the sign on the Moon say?
 - There's a message on the Moon, and it's addressed to everyone.
-- Someone will read this sign again one day. Here's what it says.
+- This sign has been on the Moon since 1969. Here's what it says.
 
 *Call to action:* Follow for one piece of the record a day.
 
@@ -73,7 +73,7 @@ There's a sign on the Moon. It's on the leg of Apollo 11's lander, behind the la
 
 Fixed behind the ladder of Apollo 11's lander is a small metal sign.
 
-It shows both halves of the Earth, so whoever finds it will know which planet. Under the maps:
+It shows both halves of the Earth. Under the maps:
 
 HERE MEN FROM THE PLANET EARTH
 FIRST SET FOOT UPON THE MOON
@@ -97,7 +97,7 @@ Source: Apollo 11 Lunar Surface Journal.
 **Also:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html (photo AS11-40-5899)
 **Footage:** https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html (109:52:24)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#film
-**Sourcing note (checked Dec 22):** The inscription was read off the photo, capitals and all. In the reading, small words differ from the plate, so check the subtitles against the audio, not against the caption. First step 109:24, reading 109:52: "about half an hour." The maps are described as we see them; NASA's reason for them isn't quoted, so "so whoever finds it will know which planet" is our line. 
+**Sourcing note (checked Dec 22):** The inscription was read off the photo, capitals and all. In the reading, small words differ from the plate, so check the subtitles against the audio, not against the caption. First step 109:24, reading 109:52: "about half an hour." The maps are described as we see them; NASA's reason for them isn't quoted. 
 
 ## Tuesday, January 26, 2027 — The disc they nearly forgot
 
@@ -309,7 +309,7 @@ What was in them?
 - Signs of great heat, and no sign that water had been involved.
 - No living organisms, and no fossils of any.
 
-These were results from laboratories, published for other scientists to test. Many of the samples are still being studied.
+These were results from laboratories, published for other scientists to test.
 
 Sources: NASA, Where No Man Has Gone Before (SP-4214); American Association for the Advancement of Science.
 
@@ -321,7 +321,7 @@ Sources: NASA, Where No Man Has Gone Before (SP-4214); American Association for 
 **Also:** https://www.csiro.au/en/news/All/Articles/2024/June/Armalcolite-mineral (armalcolite)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#data
 **Images:** `week-9-images/`; credits in `credits.md`.
-**Sourcing note (checked Dec 22):** NASA's history says "at least three new ones unique to the moon." Armalcolite was later found on Earth (January 5's post), so the copy says "that weren't" known, not "unique." Earlier posts already used the 142 scientists and the conference, so both are left out. "Still being studied" is general knowledge; NASA's curation office is the place to cite if asked. **This is the weakest of the 28.** If the week needs to lose a post, lose this one and let Friday stand alone (then cut "More on that tomorrow" from Friday's caption).
+**Sourcing note (checked Dec 22):** NASA's history says "at least three new ones unique to the moon." Armalcolite was later found on Earth (January 5's post), so the copy says "that weren't" known, not "unique." Earlier posts already used the 142 scientists and the conference, so both are left out. **This is the weakest of the 28.** If the week needs to lose a post, lose this one and let Friday stand alone (then cut "More on that tomorrow" from Friday's caption).
 
 ## Sunday, January 31, 2027 — The twin reflector
 

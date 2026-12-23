@@ -70,7 +70,7 @@ How do you walk where you weigh one-sixth as much? During Apollo 11's moonwalk, 
 
 *Caption:*
 
-Nobody could fully practice this one on Earth.
+How do you walk on the Moon? Somebody had to find out.
 
 During the moonwalk, Buzz Aldrin spent a few minutes jogging, stopping, turning and hopping in front of the TV camera, telling Houston what worked. You have to keep track of your center of mass, he said, because it can take two or three paces to get your feet back under you. To change direction, you put a foot out to the side and cut, like a football player.
 
@@ -87,7 +87,7 @@ Source: Apollo 11 Lunar Surface Journal, "Mobility and Photography." The video l
 **Source:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.mobility.html (110:13:15 to 110:15:10)
 **Footage:** https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html (110:13:30)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#film
-**Sourcing note (checked Dec 22):** All of it is one long transmission from Aldrin at 110:13:42. "Like a football player" and "the so-called kangaroo hop does work, but ... forward mobility is not quite as good" are his words; "walking won" is our summary of "the more conventional one foot after another." The date is given as July 1969 because the moonwalk ran past midnight UTC. "Nobody could fully practice this" is our framing: crews did train with partial-gravity rigs, so don't sharpen it to "never practiced."
+**Sourcing note (checked Dec 22):** All of it is one long transmission from Aldrin at 110:13:42. "Like a football player" and "the so-called kangaroo hop does work, but ... forward mobility is not quite as good" are his words; "walking won" is our summary of "the more conventional one foot after another." The date is given as July 1969 because the moonwalk ran past midnight UTC. Crews did train with partial-gravity rigs, so don't write that nobody had practiced.
 
 ## Tuesday, January 5, 2027 — A mineral with three names in it
 
@@ -279,9 +279,9 @@ January 9, 1969: NASA named Neil Armstrong, Michael Collins and Buzz Aldrin as t
 
 **X first reply:** Source: NASA, "50 Years Ago: NASA Names Apollo 11 Crew" https://www.nasa.gov/history/50-years-ago-nasa-names-apollo-11-crew/
 
-**Bluesky** (269) — image: `week-6-images/jan-09-crew-1.jpg`
+**Bluesky** (244) — image: `week-6-images/jan-09-crew-1.jpg`
 
-January 9, 1969: NASA named Neil Armstrong, Michael Collins and Buzz Aldrin as the crew of Apollo 11. Each had flown in space once, on Gemini. The first Moon landing was theirs only if the two flights before them, Apollo 9 and Apollo 10, went well. #Apollo11 #OnThisDay
+January 9, 1969: NASA named Neil Armstrong, Michael Collins and Buzz Aldrin as the crew of Apollo 11. Each had flown in space once, on Gemini. The first Moon landing was theirs only if the two flights before them went well. #Apollo11 #OnThisDay
 
 **Bluesky first reply:** the same source link.
 **Bluesky alt text:** NASA photo, January 10, 1969: Buzz Aldrin, Neil Armstrong and Michael Collins in business suits after their first press conference as the Apollo 11 crew.
@@ -303,10 +303,11 @@ Source: NASA History, "50 Years Ago: NASA Names Apollo 11 Crew."
 
 **Alt text for the cards:** (1) as on Bluesky. (2) Text card: the prime crew and the backup crew, Lovell, Anders and Haise, with the two flights that had to go well first.
 **Source:** https://www.nasa.gov/history/50-years-ago-nasa-names-apollo-11-crew/
+**Also:** https://www.nasa.gov/history/55-years-ago-one-year-before-the-moon-landing/ (Collins replaced by Lovell)
 **Also:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/images11.html (photo S69-16682)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/
 **Images:** `week-6-images/`; credits in `credits.md`.
-**Sourcing note (checked Dec 22):** The announcement was January 9 and the press conference January 10; the photo is from the 10th, so don't caption it "the announcement." NASA's article says "if all went well on the two flights preceding it." "Exactly once" is the article's "each having flown one Gemini mission" (Armstrong's X-15 flights didn't reach space by either definition used today). Naming the two flights as Apollo 9 and 10 is common record, not in the article.
+**Sourcing note (checked Dec 22):** The announcement was January 9 and the press conference January 10; the photo is from the 10th, so don't caption it "the announcement." NASA's article says "if all went well on the two flights preceding it." "Exactly once" is the article's "each having flown one Gemini mission" (Armstrong's X-15 flights didn't reach space by either definition used today). The article gives the bone spur; NASA's "55 Years Ago: One Year Before the Moon Landing" lists Collins with Borman and Anders and says Lovell took the seat, which is why the caption can say the first trip to the Moon was missed.
 
 ## Sunday, January 10, 2027 — 28 problems
 
@@ -331,7 +332,7 @@ What went wrong on Apollo 11? NASA wrote it down.
 
 Section 16 of the Mission Report, published in November 1969, is called "Anomaly Summary." By our count it has 28 numbered entries, from an engine system that leaked nitrogen to a television cable that kept springing back into coils and could have tripped someone.
 
-Most end the same way: "This anomaly is closed." That means NASA had found a likely cause or decided what to do about it. Some don't. When the report went to print, NASA was still working out why a cooling valve had misbehaved, and why the discarded service module came down near the crew instead of skipping away.
+Twenty-six of them end the same way: "This anomaly is closed." That means NASA had found a likely cause or decided what to do about it. Two don't. When the report went to print, NASA was still working out why a cooling valve had misbehaved, and why the discarded service module came down near the crew instead of skipping away.
 
 A record that shows its own faults is easier to check. The report is in File 02, link in bio.
 
@@ -343,4 +344,4 @@ Scan: NASA, Apollo 11 Mission Report (MSC-00171), November 1969, page 16-21, pub
 **Source:** https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf (section 16, printed pages 16-1 to 16-22, PDF pages 280 to 301)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#telemetry
 **Images:** `week-6-images/`; credits in `credits.md`.
-**Sourcing note (checked Dec 22):** The count is ours, from the scans: 16.1.1 to 16.1.11 (command and service modules), 16.2.1 to 16.2.14 (lunar module) and 16.3.1 to 16.3.3 (government-furnished equipment), 28 in all. Pages 16-1, 16-7 to 16-9, 16-17, 16-18 and 16-20 to 16-22 were read; the entries on the other pages were not, so "at least two were still open" is as far as that goes: 16.1.10 (glycol temperature control valve) and 16.1.11 (service module entry). The report's word is "anomaly"; "problem" is from its first line, "significant problems or discrepancies." Jan 18's Reel tells the switch story, so keep it to one line here. The "easier to check" line is our comment: keep it calm. The number MSC-00171 and the date November 1969 are on the cover.
+**Sourcing note (checked Dec 22):** The count is ours, from the scans: 16.1.1 to 16.1.11 (command and service modules), 16.2.1 to 16.2.14 (lunar module) and 16.3.1 to 16.3.3 (government-furnished equipment), 28 in all. All 22 pages were read on December 23: 26 entries end "This anomaly is closed" and two end "This anomaly is open": 16.1.10 (glycol temperature control valve) and 16.1.11 (service module entry). The report's word is "anomaly"; "problem" is from its first line, "significant problems or discrepancies." Jan 18's Reel tells the switch story, so keep it to one line here. The "easier to check" line is our comment: keep it calm. The number MSC-00171 and the date November 1969 are on the cover.
