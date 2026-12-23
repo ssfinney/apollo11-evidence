@@ -2,7 +2,7 @@
 
 **DRAFT — awaiting Stephen's approval. Nothing here is scheduled or published.**
 
-Seven days, Monday January 25 to Sunday January 31, 2027, for X (@apolloevidence), Instagram (@Apollo_evidence) and Bluesky (@apolloevidence.bsky.social), with Facebook Reel versions for the 2 video days. Daily info-only posts, no replies, per the project rules. Same slots as Week 5: X 9:30 AM, Instagram noon, Bluesky 7 PM Eastern. This bank follows Week 8.
+Seven days, Monday January 25 to Sunday January 31, 2027, for X (@apolloevidence), Instagram (@Apollo_evidence) and Bluesky (@apolloevidence.bsky.social), with Facebook Reel versions for the two video days. Daily info-only posts, no replies, per the project rules. Same slots as Week 5: X 9:30 AM, Instagram noon, Bluesky 7 PM Eastern. This bank follows Week 8.
 
 **The arc.** What they left, what they brought back, and who they remembered. Two messages stayed on the Moon (the plaque and a disc that was nearly forgotten). Wednesday is the 60th anniversary of the Apollo 1 fire and is kept quiet on purpose. Thursday answers whether planting a flag was a claim. Friday and Saturday are a pair: soil that looked wet, and what the laboratories said. Sunday hands over to Apollo 14.
 

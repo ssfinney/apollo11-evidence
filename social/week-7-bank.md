@@ -2,7 +2,7 @@
 
 **DRAFT — awaiting Stephen's approval. Nothing here is scheduled or published.**
 
-Seven days, Monday January 11 to Sunday January 17, 2027, for X (@apolloevidence), Instagram (@Apollo_evidence) and Bluesky (@apolloevidence.bsky.social), with Facebook Reel versions for the 3 video days. Daily info-only posts, no replies, per the project rules. Same slots as Week 5: X 9:30 AM, Instagram noon, Bluesky 7 PM Eastern. This bank follows Week 6.
+Seven days, Monday January 11 to Sunday January 17, 2027, for X (@apolloevidence), Instagram (@Apollo_evidence) and Bluesky (@apolloevidence.bsky.social), with Facebook Reel versions for the three video days. Daily info-only posts, no replies, per the project rules. Same slots as Week 5: X 9:30 AM, Instagram noon, Bluesky 7 PM Eastern. This bank follows Week 6.
 
 **The arc.** A week about the ground. Dust that won't hang in the air, a crater that isn't there, tracks that show up from orbit, a map one person corrected before the photos existed, a radiation dose, backpacks that shook the seismometer, and a flag that didn't stay up. Most of these are things people ask about the Moon landing, answered without arguing with anyone.
 
