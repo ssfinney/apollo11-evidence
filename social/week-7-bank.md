@@ -1,6 +1,6 @@
 # Apollo 11 Evidence — Week 7 post bank (days 43–49)
 
-**DRAFT — awaiting Stephen's approval. Nothing here is scheduled or published.**
+**DRAFT, ON HOLD — not approved by Stephen. Nothing here may be scheduled or published.**
 
 Seven days, Monday January 11 to Sunday January 17, 2027, for X (@apolloevidence), Instagram (@Apollo_evidence) and Bluesky (@apolloevidence.bsky.social), with Facebook Reel versions for the three video days. Daily info-only posts, no replies, per the project rules. Same slots as Week 5: X 9:30 AM, Instagram noon, Bluesky 7 PM Eastern. This bank follows Week 6.
 
