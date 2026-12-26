@@ -1,6 +1,6 @@
 # Apollo 11 Evidence — Week 5 post bank (days 29–35)
 
-**DRAFT — awaiting Stephen's approval. Nothing here is scheduled or published.**
+**Approved by Stephen on December 23, 2026, with three caption fixes approved on December 26 (Dec 28, Dec 29 and Jan 3).**
 
 Seven days, Monday December 28, 2026 to Sunday January 3, 2027, for X (@apolloevidence), Instagram (@Apollo_evidence) and Bluesky (@apolloevidence.bsky.social), with Facebook Reel versions for the four video days. Daily info-only posts, no replies, per the project rules. Same slots as Week 4: X 9:30 AM, Instagram noon, Bluesky 7 PM Eastern.
 
@@ -26,7 +26,7 @@ Seven days, Monday December 28, 2026 to Sunday January 3, 2027, for X (@apolloev
 2. **The Reel shape** is the one in the December 19 note on issue #47: hook in the first 2 seconds, a reason to stay, a payoff about 70% of the way through with the record itself on screen, and one soft call to action in the last 3 seconds. On-screen text changes every 2 to 5 seconds, longer only while a document is on screen. The credit moves to the caption, with a small "NASA" corner mark throughout.
 3. **A small call-to-action test.** Dec 28 and 29 end on "File 0X ... Link in bio" because their sources are on the site. Dec 31 and Jan 3 end on "Follow for one piece of the record a day." because theirs aren't, and a "link in bio" there would send people to a page without the source. Two of each gives a first read on which does more, though four Reels is too few to prove anything.
 4. **Evidence inserts.** Three Reels cut from the clip to a still of the record. Those stills are in `week-5-images/` as `reel-insert-*.jpg`, 1080×1920, placed so on-screen text has room above and below.
-5. **Clip timings are unconfirmed.** This session's network blocks NASA's file server, so Claude read the video library's descriptions and the journal's transcript but couldn't open the clips. The in and out points below are worked out from transcript times. Please check each by eye before you cut, and correct them here if they're off.
+5. **Clip timings are Muse's.** Claude couldn't open the clips and worked from transcript times. Muse checked each by eye and ear on December 26, and the in and out points below are Muse's, from the review on PR #48.
 6. **Links on Instagram.** For sources not on the site, the caption names the page or report instead of saying "link in bio." On Facebook the first comment can carry the direct link.
 
 **How to cut the Reels:** same as Week 4 (1080×1920, 30 fps, H.264, under 30 seconds, clip in the middle band, dark panels above and below, the clip's own NASA audio only, no added music, burned-in subtitles where there's speech). The video library asks that digitizers be credited, so keep each caption's credit line.
@@ -48,7 +48,7 @@ Neil Armstrong was the first person on the Moon. So who filmed his first step? N
 Neil Armstrong was the first person on the Moon. So who filmed his first step? Nobody was outside. A TV camera rode on a fold-down tray on the side of the lander, and Armstrong released it himself from the porch. A 16 mm film camera in Aldrin's window recorded the same step. #Apollo11
 
 **Bluesky first reply:** the same source link.
-**Bluesky alt text:** Split-screen NASA footage of Neil Armstrong coming down the lunar module's ladder, July 20, 1969: the TV camera's view beside the 16 mm film camera's view from Aldrin's window. Text explains that the TV camera was on a fold-down tray on the lander.
+**Bluesky alt text:** Split-screen NASA footage of Neil Armstrong coming down the lunar module's ladder, July 20, 1969: the 16 mm film camera's view from Aldrin's window on top, the TV camera's view below. Text explains that the TV camera was on a fold-down tray on the lander.
 
 **Instagram — Reel**
 
@@ -59,18 +59,18 @@ Neil Armstrong was the first person on the Moon. So who filmed his first step? N
 
 *Call to action:* File 01: watch both. Link in bio.
 
-*Clip:* NASA Apollo 11 Video Library, `a11stepDACTV.mov` (3 min 51 s): a split screen of synchronized views from the lander's 16 mm sequence camera and the TV camera, 109:22:06 to 109:25:44, by Gary Neff. The step should fall about 2:10 to 2:20 into the clip; try the window 1:55 to 2:25. (Dec 23's Reel used `a11.v1092338.mov`, so this isn't a repeat.)
+*Clip:* NASA Apollo 11 Video Library, `a11stepDACTV.mov` (3 min 51 s): a split screen of synchronized views from the lander's 16 mm sequence camera and the TV camera, 109:22:06 to 109:25:44, by Gary Neff. Window used: 112 to 139 s; the step falls about 17 to 20 s into the Reel. (Dec 23's Reel used `a11.v1092338.mov`, so this isn't a repeat.)
 *On-screen text, in order:*
 1. (0–2 s) Nobody was outside. So who filmed the first step?
 2. (2–5 s) Not Buzz Aldrin. He was still inside.
 3. (5–8 s) The answer was on the side of the lander.
 4. (8–12 s) On the porch, Armstrong pulled a D-ring.
 5. (12–16 s) A tray swung down, with a TV camera on it.
-6. (16–20 s) Labels on the two halves: "TV camera" and "16 mm film, Aldrin's window"
+6. (16–20 s) Same step, two cameras: with labels on the two halves, "16 mm film, Aldrin's window" (top) and "TV camera" (bottom)
 7. (20–24 s) Same step. Two cameras. Nobody outside.
 8. (24–27 s) File 01: watch both. Link in bio.
 
-Check by eye which half is which before adding the labels; the library's description doesn't say.
+Muse checked by eye which half is which; the library's description doesn't say.
 
 *Caption:*
 
@@ -78,7 +78,7 @@ If Neil Armstrong was the first person on the Moon, who filmed him getting there
 
 Nobody was outside. The TV camera was packed on a fold-down equipment tray on the side of the lunar module. On the porch, before he went down the ladder, Armstrong pulled a D-ring that released it. Inside, Buzz Aldrin switched on the TV circuit, and Houston had a picture.
 
-A second camera, shooting 16 mm film, was looking down from Aldrin's window. This video shows both views side by side.
+A second camera, shooting 16 mm film, was looking down from Aldrin's window. This video shows both views at once.
 
 Video: NASA television and 16 mm film, July 20, 1969, from NASA's Apollo 11 Video Library (public domain). Split-screen clip: Gary Neff.
 Source: Apollo 11 Lunar Surface Journal, "One Small Step." The video library is in File 01, link in bio.
@@ -103,9 +103,9 @@ Did Apollo 11 land with 30 seconds of fuel left? Houston did call "30 seconds." 
 
 **X first reply:** Source: NASA, Apollo 11 Mission Report (1969), page 9-24 https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf
 
-**Bluesky** (255) — video: this day's Reel
+**Bluesky** (272) — video: this day's Reel
 
-Did Apollo 11 land with 30 seconds of fuel left? Houston did call "30 seconds." But that count ran to a decision, land in 20 seconds or abort, not to empty. NASA's 1969 mission report puts engine cutoff with about 45 seconds of firing time left. #Apollo11
+Did Apollo 11 land with 30 seconds of fuel left? Houston did call "30 seconds." But that count ran to a decision, land in 20 seconds or abort, not to empty. NASA's 1969 mission report puts engine cutoff with about 45 seconds of firing time left. Video shortened. #Apollo11
 
 **Bluesky first reply:** the same source link.
 **Bluesky alt text:** 16 mm film from the lunar module's window during the last seconds of the Apollo 11 landing, July 20, 1969, then a chart from NASA's mission report showing engine cutoff with 45 seconds of firing time remaining.
@@ -119,7 +119,7 @@ Did Apollo 11 land with 30 seconds of fuel left? Houston did call "30 seconds." 
 
 *Call to action:* File 02: the mission report. Link in bio.
 
-*Clip:* NASA Apollo 11 Video Library, `a11f.1024502.mov` (1 min 17 s): 16 mm film of the final forty seconds, described as time-lapse with real-time audio, starting at Houston's "60 seconds" call. Try the window 0:27 to 0:57: the "30 seconds" call should be near 0:29 and "The Eagle has landed" near 0:56.
+*Clip:* NASA Apollo 11 Video Library, `a11f.1024502.mov` (1 min 17 s): 16 mm film of the final forty seconds, described as time-lapse with real-time audio, starting at Houston's "60 seconds" call. Two pieces are joined, 26.5 to 41.5 s and 56 to 70 s, because no 29-second window holds both the "30 seconds" call (about 0:29) and "the Eagle has landed" (about 1:00 to 1:05). About 14 seconds between them are cut, and the captions say so.
 *On-screen text, in order:*
 1. (0–2 s) Did Eagle land with 30 seconds of fuel left?
 2. (2–5 s) Subtitle: Houston: "30 seconds."
@@ -142,12 +142,12 @@ NASA's Apollo 11 Mission Report has the chart. At engine cutoff it shows 45 seco
 
 Still close. Just not 30-seconds-to-empty close.
 
-Video: NASA 16 mm film, July 20, 1969, from NASA's Apollo 11 Video Library (public domain). Clip: Gerald Megason, updated by Eric Jones.
+Video: NASA 16 mm film, July 20, 1969, from NASA's Apollo 11 Video Library (public domain). Clip: Gerald Megason, updated by Eric Jones. The clip is shortened: about 14 seconds between the two calls are cut.
 Sources: NASA, Apollo 11 Mission Report, November 1969, page 9-24; Apollo 11 Lunar Surface Journal. File 02, link in bio, has the report.
 
 #Apollo11 #SpaceHistory #MoonLanding #Engineering
 
-**Facebook Reel caption:** Did Apollo 11 land with 30 seconds of fuel left? Houston did call "30 seconds," but that count ran to a decision (land in 20 seconds, or abort), not to empty. NASA's mission report puts engine cutoff with about 45 seconds of firing time left. Video: NASA 16 mm film, July 20, 1969 (public domain; clip: Gerald Megason). Sources in the comments. #Apollo11 #SpaceHistory
+**Facebook Reel caption:** Did Apollo 11 land with 30 seconds of fuel left? Houston did call "30 seconds," but that count ran to a decision (land in 20 seconds, or abort), not to empty. NASA's mission report puts engine cutoff with about 45 seconds of firing time left. Video: NASA 16 mm film, July 20, 1969 (public domain; clip: Gerald Megason). The clip is shortened: about 14 seconds between the two calls are cut. Sources in the comments. #Apollo11 #SpaceHistory
 
 **Static fallback:** `week-5-images/dec-29-fuel.jpg`. Alt text: Chart from NASA's Apollo 11 Mission Report, "Firing time remaining, sec," with engine cutoff at 45 seconds boxed in red.
 **Source:** https://www.nasa.gov/wp-content/uploads/static/apollo50th/pdf/A11_MissionReport.pdf (printed page 9-24, PDF page 181)
@@ -219,7 +219,7 @@ How do you check a moonwalk without the video? Apollo 11's crew set up the first
 
 *Call to action:* Follow for one piece of the record a day.
 
-*Clip:* NASA Apollo 11 Video Library, `a11.v1113715.mov` (58 s): the final moonwalk television scene, 111:37:15, in which Armstrong springs up to the ladder's third rung and climbs to the porch. Use the jump and the climb.
+*Clip:* NASA Apollo 11 Video Library, `a11.v1113715.mov` (58 s): the final moonwalk television scene, 111:37:15, in which Armstrong springs up to the ladder's third rung and climbs to the porch. Window used: 0 to 27 s; the spring to the ladder comes about 17 s in.
 *On-screen text, in order:*
 1. (0–2 s) How do you check a moonwalk without the video?
 2. (2–6 s) July 21, 1969. Armstrong heads for the ladder.
@@ -344,7 +344,7 @@ For years, NASA said there was no still photo of Neil Armstrong on the moonwalk.
 For years, NASA said there was no still photo of Neil Armstrong on the moonwalk. He took most of the pictures. Then in 1987, two British researchers each spotted him in a frame Buzz Aldrin took: AS11-40-5886. He's at the lander, packing samples. #Apollo11 #SpaceHistory
 
 **Bluesky first reply:** the same source link.
-**Bluesky alt text:** The well-known photo of Buzz Aldrin on the Moon, then photo AS11-40-5886, with Neil Armstrong working at the lunar module, then 16 mm film in which Armstrong's face is visible through his helmet.
+**Bluesky alt text:** The well-known photo of Buzz Aldrin on the Moon, then photo AS11-40-5886, with Neil Armstrong working at the lunar module.
 
 **Instagram — Reel**
 
@@ -355,15 +355,14 @@ For years, NASA said there was no still photo of Neil Armstrong on the moonwalk.
 
 *Call to action:* Follow for one piece of the record a day.
 
-*Clips and stills:* `week-2-images/dec-11-as11-40-5903.jpg` (Aldrin; already in the repo), `week-5-images/reel-insert-jan-03-as11-40-5886.jpg`, and two 16 mm clips from NASA's Apollo 11 Video Library: `a11f.1093633.mov` (46 s, 109:36:33, Armstrong with the contingency sample) and `a11f.1093647.mov` (5 s, 109:36:47, which the library describes as showing his visor up and his face visible).
+*Clips and stills:* `week-2-images/dec-11-as11-40-5903.jpg` (Aldrin; already in the repo), `week-5-images/reel-insert-jan-03-as11-40-5886.jpg`, and one 16 mm clip from NASA's Apollo 11 Video Library: `a11f.1093633.mov` (46 s, 109:36:33, Armstrong with the contingency sample). Not used: `a11f.1093647.mov`, the 5-second clip the library describes as showing his face. Muse found it's only 64×92, and his face is too small and washed out to see.
 *On-screen text, in order:*
 1. (0–2 s) Over the visor photo: This isn't Neil Armstrong.
 2. (2–5 s) It's Buzz Aldrin. Armstrong was holding the camera.
 3. (5–9 s) Over the sample clip: For years, NASA said there was no still photo of Armstrong out there.
 4. (9–13 s) In 1987, two British researchers each found one.
-5. (13–20 s) Insert AS11-40-5886, slow push toward Armstrong: Armstrong at the lander, packing samples.
-6. (20–24 s) Over the 5-second clip: And the film camera caught his face.
-7. (24–27 s) Follow for one piece of the record a day.
+5. (13–24 s) Insert AS11-40-5886, slow push toward Armstrong: Armstrong at the lander, packing samples.
+6. (24–27 s) Follow for one piece of the record a day.
 
 *Caption:*
 
@@ -371,20 +370,18 @@ One of the most famous photos of the Moon landing isn't of Neil Armstrong. It's 
 
 He took most of the moonwalk's photographs, and for years NASA told people there was no still photo of him out there. In 1987, two British researchers, H. J. P. Arnold and Keith Wilson, each worked out that there was. In AS11-40-5886, part of a panorama Aldrin shot, Armstrong is at the lander packing the bulk sample.
 
-The film camera had him too. In a few seconds of 16 mm footage his visor is up and you can see his face.
-
 Photos: NASA, AS11-40-5903 (by Neil Armstrong) and AS11-40-5886 (by Buzz Aldrin), both public domain.
-Video: NASA 16 mm film, from NASA's Apollo 11 Video Library (public domain). Clips: Gerald Megason.
+Video: NASA 16 mm film, from NASA's Apollo 11 Video Library (public domain). Clip: Gerald Megason.
 Sources: Apollo 11 Lunar Surface Journal; NASA image article, "Neil Armstrong on the Lunar Surface."
 
 #Apollo11 #NeilArmstrong #BuzzAldrin #SpaceHistory
 
-**Facebook Reel caption:** One of the most famous photos of the Moon landing isn't of Neil Armstrong. It's Buzz Aldrin, and Armstrong was holding the camera. For years NASA said there was no still photo of Armstrong on the moonwalk. In 1987, two British researchers each found him in a frame Aldrin took. Photos and film: NASA (public domain; clips: Gerald Megason). Sources in the comments. #Apollo11 #SpaceHistory
+**Facebook Reel caption:** One of the most famous photos of the Moon landing isn't of Neil Armstrong. It's Buzz Aldrin, and Armstrong was holding the camera. For years NASA said there was no still photo of Armstrong on the moonwalk. In 1987, two British researchers each found him in a frame Aldrin took. Photos and film: NASA (public domain; clip: Gerald Megason). Sources in the comments. #Apollo11 #SpaceHistory
 
 **Static fallback:** `week-5-images/jan-03-armstrong.jpg`. Alt text: Photo AS11-40-5886 with a gold box around Neil Armstrong, working in the shadow of the lunar module, with the US flag and the foil experiment to the left.
 **Source:** https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.5886.html
 **Also:** https://www.nasa.gov/image-article/neil-armstrong-lunar-surface/
-**Footage:** https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html (109:36:33 and 109:36:47)
+**Footage:** https://history.nasa.gov/wp-content/uploads/static/history/alsj/a11/video11.html (109:36:33)
 **Site section:** https://ssfinney.github.io/apollo11-evidence/#film
 **Sourcing note (checked Dec 22):** The journal has Armstrong recalling in 1991 that NASA kept saying there weren't any pictures of him, JSC Public Affairs telling Wilson the same, and the 1987 work by Arnold and by Wilson, done independently. NASA's image article says Armstrong took most of the photographs. The journal's commentary is copyrighted, so this is paraphrased, not quoted. Don't say AS11-40-5886 is the only still of Armstrong: he also shows up elsewhere, including as a reflection in Aldrin's visor.
 
