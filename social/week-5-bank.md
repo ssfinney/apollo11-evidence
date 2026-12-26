@@ -318,7 +318,7 @@ It was never needed. On July 24, all three astronauts splashed down in the Pacif
 
 The memo is in the National Archives, and you can read both pages online.
 
-Source: National Archives, Richard Nixon Presidential Library.
+Memo scan: National Archives, Richard Nixon Presidential Library (public domain US government work).
 
 #Apollo11 #SpaceHistory #NationalArchives #History
 
