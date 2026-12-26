@@ -53,7 +53,7 @@ Figure 6-7, "Signal recorded when Astronaut Armstrong ascended the ladder of the
 3. "It was never needed."
 
 - **Scan:** National Archives, Richard Nixon Presidential Library — https://www.archives.gov/files/presidential-libraries/events/centennials/nixon/images/exhibit/rn100-6-1-2.pdf
-- **License:** The memo is a White House staff document from 1969, which Claude takes to be a public domain US government work; the exhibit page wasn't checked for a rights statement. Cards 1 and 3 are original work.
+- **License:** Public domain US government work. Checked Dec 26, 2026: the exhibit page carries no rights statement; NARA's FAQ states that in general all government records are in the public domain and may be freely used, with donated materials the exception — this is a 1969 White House staff memo, not a donation. Caption credit: "Memo scan: National Archives, Richard Nixon Presidential Library (public domain US government work)." Cards 1 and 3 are original work.
 
 ## jan-03-armstrong.jpg (fallback) and reel-insert-jan-03-as11-40-5886.jpg — Sunday, January 3
 
